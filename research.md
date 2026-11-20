@@ -45,7 +45,7 @@ I am strongly committed to <strong>open science</strong>: over 90% of my work is
 
 <h2 id="peer-reviewed-conferences-and-workshops" class="section-title">Peer-reviewed Conferences and Workshops</h2>
 
-<p>[P22] Mengyu Yang, <strong>You Zhang</strong>, Vishnu Raj, Olha Townsend, James Hays, Andrea Fanelli, and Gautam Bhattacharya. <strong>Learning Spatially Aware Audio-Visual Features from Videos with Mono Audio</strong>, in <em>Proc. IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)</em>, 2027.</p>
+<p>[P22] Mengyu Yang, <strong>You Zhang</strong>, Vishnu Raj, Olha Townsend, James Hays, Andrea Fanelli, and Gautam Bhattacharya. <strong>Learning Spatially Aware Audio-Visual Features from Videos with Mono Audio</strong>, in <em>Proc. IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)</em>, 2027. <a class="pub-link" href="https://arxiv.org/abs/2611.19593">arXiv</a></p>
 
 <p>[P21] Xuanjun Chen, Chia-Yu Hu, I-Ming Lin, Yi-Cheng Lin, I-Hsiang Chiu, <strong>You Zhang</strong>, Sung-Feng Huang, Yi-Hsuan Yang, Haibin Wu, Hung-yi Lee, and Jyh-Shing Roger Jang. <strong>How Does Instrumental Music Help SingFake Detection?</strong>, in <em>Proc. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2026. <a class="pub-link" href="https://ieeexplore.ieee.org/document/11460829">link</a> <a class="pub-link" href="https://arxiv.org/abs/2509.14675">arXiv</a></p>
 
