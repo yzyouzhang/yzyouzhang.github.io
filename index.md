@@ -6,7 +6,7 @@ tagline: "Spatial Audio · Audio-Visual Learning · Audio Deepfake Detection"
 
 [//]: # (This project is a slight customization based off of some great work by [NC State University Libraries](https://www.lib.ncsu.edu/. )
 
-*Last Update: 11/04/2026*
+*Last Update: 11/29/2026*
 {: .last-update}
 
 I joined [Télécom Paris](https://www.telecom-paris.fr/en/home) as an Assistant Professor with the [Audio Data Analysis and Signal Processing (ADASP) group](https://adasp.telecom-paris.fr/) at Laboratoire LTCI in November 2026! Before that, I was a Senior Researcher on Spatial Audio and Multimodal AI at [Dolby Laboratories](https://www.dolby.com/). I obtained my PhD from the [Audio Information Research Lab](https://labsites.rochester.edu/air/), University of Rochester, NY, USA. I was fortunate to work with [Prof. Zhiyao Duan](https://hajim.rochester.edu/ece/sites/zduan/) during my PhD. Take a look at [my CV](./You_Neil_Zhang_CV_2026_Nov.pdf).
@@ -59,6 +59,7 @@ TMM, MLSP, ICIP -->
 
 {: .news-list}
 
+- **2026/11** *award*{: .tag-award} My very-first paper "[One-Class Learning Towards Synthetic Voice Spoofing Detection](https://ieeexplore.ieee.org/document/9417604)" received the **2026 IEEE SPS Signal Processing Letters Best Paper Award**! The award recognizes the best articles published in *IEEE Signal Processing Letters* over the five-year window 2021–2025. I am deeply grateful to my co-authors Fei Jiang and Zhiyao Duan, to the IEEE SPS Awards Board, and to the researchers who nominated our paper.
 - **2026/10** *milestone*{: .tag-milestone} My PhD thesis is available online! [UR Library](https://hdl.handle.net/1802/39224){: .pub-link} [ProQuest](https://www.proquest.com/openview/5d3d04e815fcd3403fc609b3acd85f6d/){: .pub-link}
 - **2026/10** *event*{: .tag-event} I attended [DCASE 2026](https://dcase.community/workshop2026/index) at Tufts and [SANE 2026](https://saneworkshop.org/sane2026/) at MIT. 
 - **2026/09** *talk*{: .tag-talk} I attended [DAFx 2026](https://dafx26.mit.edu/) at MIT and presented a tutorial with Yoshiki Masuyama, titled "From Neural Fields to Personalized Spatial Audio: A Hands-on Tutorial on HRTF Modeling". [Code](https://github.com/yzyouzhang/dafx2026-hrtf-tutorial){: .pub-link} [Slides](https://yzyouzhang.com/resources/DAFx-HRTF-Tutorial-0901.pdf){: .pub-link}
@@ -130,7 +131,7 @@ TMM, MLSP, ICIP -->
 **One-Class Learning Towards Synthetic Voice Spoofing Detection**, 
 *IEEE Signal Processing Letters*, 
 vol. 28, pp. 937-941, 2021.
-[DOI](https://ieeexplore.ieee.org/document/9417604){: .pub-link} [arXiv](https://arxiv.org/abs/2010.13995){: .pub-link} [code](https://github.com/yzyouzhang/AIR-ASVspoof){: .pub-link} [video](https://www.youtube.com/watch?v=pX9aq8CaIvk){: .pub-link} [poster](https://labsites.rochester.edu/air/publications/ICASSP2022Poster_Neil.pdf){: .pub-link} [slides](https://labsites.rochester.edu/air/publications/ICASSP2022Slides_Neil.pdf){: .pub-link} [project](https://labsites.rochester.edu/air/projects/asvspoof.html){: .pub-link} <!-- [illuminate](https://illuminate.google.com/library?play=RMGW3d__a5PH3){: .pub-link} -->
+[DOI](https://ieeexplore.ieee.org/document/9417604){: .pub-link} [arXiv](https://arxiv.org/abs/2010.13995){: .pub-link} [code](https://github.com/yzyouzhang/AIR-ASVspoof){: .pub-link} [video](https://www.youtube.com/watch?v=pX9aq8CaIvk){: .pub-link} [poster](https://labsites.rochester.edu/air/publications/ICASSP2022Poster_Neil.pdf){: .pub-link} [slides](https://labsites.rochester.edu/air/publications/ICASSP2022Slides_Neil.pdf){: .pub-link} [project](https://labsites.rochester.edu/air/projects/asvspoof.html){: .pub-link} <!-- [illuminate](https://illuminate.google.com/library?play=RMGW3d__a5PH3){: .pub-link} --> <span class="award">2026 IEEE SPS Signal Processing Letters Best Paper Award</span>
 
 </div>
 
