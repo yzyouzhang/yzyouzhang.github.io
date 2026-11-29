@@ -15,7 +15,7 @@ A dataset of partially edited deepfake speech. Short segments of real utterances
 
 Paper: *PartialEdit: Identifying Partial Deepfakes in the Era of Neural Speech Editing*, Interspeech 2025.
 
-[Download (Zenodo)](https://doi.org/10.5281/zenodo.15519187){: .pub-link} [Demo page](/PartialEdit/){: .pub-link} [Paper](https://arxiv.org/abs/2506.02958){: .pub-link}
+[Download (Zenodo)](https://zenodo.org/records/18829689){: .pub-link} [Demo page](/PartialEdit/){: .pub-link} [Paper](https://arxiv.org/abs/2506.02958){: .pub-link}
 
 ### CtrSVDD
 
@@ -97,6 +97,8 @@ More code for my other projects is on my [GitHub](https://github.com/yzyouzhang)
 Shared in the hope that they help students preparing their own applications:
 
 - [Audio Research in the US](https://github.com/yzyouzhang/Audio_Research_in_US/): a curated list of professors at U.S. universities working on speech, music, audio, and acoustics, for students looking for RA, Ph.D., or postdoc positions in audio research. Contributions are welcome!
-<!-- - Academic job application statements: [Research](/resources/You_Neil_Zhang_research_statement.pdf), [Teaching](/resources/You_Neil_Zhang_teaching_statement.pdf), [Diversity](/resources/You_Neil_Zhang_diversity_statement.pdf) -->
-<!-- - [Application materials for the Edward Peck Curtis Award for Excellence in Teaching](/resources/Teaching_Award_application_materials_Neil.pdf) (Jan 2024)
+
+<!--
+- Academic job application statements: [Research](/resources/You_Neil_Zhang_research_statement.pdf), [Teaching](/resources/You_Neil_Zhang_teaching_statement.pdf), [Diversity](/resources/You_Neil_Zhang_diversity_statement.pdf)
+- [Application materials for the Edward Peck Curtis Award for Excellence in Teaching](/resources/Teaching_Award_application_materials_Neil.pdf) (Jan 2024)
 - [ICASSP 2023 Rising Stars in Signal Processing poster](/resources/ICASSP2023_Rising_Star_Neil_final.pdf) -->
