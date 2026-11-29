@@ -75,19 +75,19 @@ layout: page
 
 ### Students Mentored
 
-**Kyungbok Lee**, Computer Science Undergraduate@UR, Next Move: PhD student@Utah
+**[Kyungbok Lee](https://bok-bok.github.io/)**, Computer Science Undergraduate@UR, Next Move: PhD student@Utah
 
 **Yanyu Zhou**, Electrical Engineering Undergraduate@UESTC, Next Move: PhD student@UL Lafayette
 
-**Yutong Wen**, Audio & Music Engineering Undergrad@UR, Next Move: Next Move: PhD student@UIUC, now PhD student@MIT
+**[Yutong Wen](https://yutongwen.github.io/)**, Audio & Music Engineering Undergrad@UR, Next Move: PhD student@UIUC, now PhD student@MIT
 
 **Enting Zhou**, Computer Science Undergraduate@UR, Next Move: Master@UCSD
 
-**Yongyi Zang**, Audio & Music Engineering Undergrad@UR, Next Move: Machine Learning Engineer@Neosensory
+**[Yongyi Zang](https://yongyi.dev/en/)**, Audio & Music Engineering Undergrad@UR, Next Move: Machine Learning Engineer@Neosensory
 
 **Ye In (Brynn) Lee**, Data Science Master@UR, Next Move: IngenID
 
-**Siwen (Sivan) Ding**, Data Science Master@Columbia, Next Move: PhD student@NYU
+**[Siwen (Sivan) Ding](https://steinhardt.nyu.edu/people/siwen-sivan-ding)**, Data Science Master@Columbia, Next Move: PhD student@NYU
 
 **Abudukelimu Wuerkaixi**, junior PhD student@Tsinghua
 
