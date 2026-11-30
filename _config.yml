@@ -9,7 +9,7 @@ locale: en_US
 owner:
   name: You (Neil) Zhang  张优
   avatar: Neil_profile_photo_square.jpg
-  bio: Assistant Professor @ Télécom Paris
+  bio: 'Assistant Professor @ <a href="https://www.telecom-paris.fr/you-neil-zhang?l=en">Télécom Paris</a>'
   website: #https://yzyouzhang.com
   email: you.zhang@telecom-paris.fr #yzyouzhang@gmail.com #personal email
 #  twitter: yzyouzhang

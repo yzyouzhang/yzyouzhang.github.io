@@ -15,6 +15,8 @@ I am strongly committed to <strong>open science</strong>: over 90% of my work is
 
 <h2 id="preprints" class="section-title">Preprints</h2>
 
+<p>[U8] Yi Wu, Olha Townsend, Qianqian Fang, Magdalena Fuentes, and <strong>You Zhang</strong>. <strong>Reverberant Speech Conditioning for Material-Aware Acoustic Parameter Mapping</strong>, in <em>arXiv preprint arXiv:2611.11834</em>, 2026. <a class="pub-link" href="https://arxiv.org/abs/2611.11834">arXiv</a></p>
+
 <p>[U7] Lin Zhang, <strong>You Zhang</strong>, Nicholas Evans, Xin Wang, David Harwath, Abhinav Dhall, Bowen Shi, Chengzhe Sun, Siwei Lyu, and Sanjeev Khudanpur. <strong>Partially Edited Audio: Generation, Defense, and Open Problems</strong>, in <em>arXiv preprint arXiv:2610.37640</em>, 2026. <a class="pub-link" href="https://arxiv.org/abs/2610.37640">arXiv</a></p>
 
 <p>[U6] Meenakshi Krishnan, <strong>You Zhang</strong>, Ramani Duraiswami, and C. Phillip Brown. <strong>HRTF Upsampling and Personalization via Neural Operators</strong>, in <em>arXiv preprint arXiv:2610.20400</em>, 2026. <a class="pub-link" href="https://arxiv.org/abs/2610.20400">arXiv</a></p>

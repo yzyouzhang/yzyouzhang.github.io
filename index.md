@@ -1,7 +1,7 @@
 ---
 layout: home
 excerpt: "You Zhang's Homepage"
-tagline: "Spatial Audio · Audio-Visual Learning · Audio Deepfake Detection"
+tagline: "Multimodal Generative AI for Audio"
 ---
 
 [//]: # (This project is a slight customization based off of some great work by [NC State University Libraries](https://www.lib.ncsu.edu/. )
