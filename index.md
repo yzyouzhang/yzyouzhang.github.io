@@ -6,7 +6,7 @@ tagline: "Multimodal Generative AI for Audio"
 
 [//]: # (This project is a slight customization based off of some great work by [NC State University Libraries](https://www.lib.ncsu.edu/. )
 
-*Last Update: 11/29/2026*
+*Last Update: 12/12/2026*
 {: .last-update}
 
 I joined [Télécom Paris](https://www.telecom-paris.fr/en/home) as an Assistant Professor with the [Audio Data Analysis and Signal Processing (ADASP) group](https://adasp.telecom-paris.fr/) at Laboratoire LTCI in November 2026! Before that, I was a Senior Researcher on Spatial Audio and Multimodal AI at [Dolby Laboratories](https://www.dolby.com/). I obtained my PhD from the [Audio Information Research Lab](https://labsites.rochester.edu/air/), University of Rochester, NY, USA. I was fortunate to work with [Prof. Zhiyao Duan](https://hajim.rochester.edu/ece/sites/zduan/) during my PhD. Take a look at [my CV](./You_Neil_Zhang_CV_2026_Nov.pdf).
@@ -29,7 +29,7 @@ TMM, MLSP, ICIP -->
 <!--
 [Research Statement](./resources/You_Neil_Zhang_research_statement.pdf) \| [Teaching Statement](./resources/You_Neil_Zhang_teaching_statement.pdf) \| [Diversity Statement](./resources/You_Neil_Zhang_diversity_statement.pdf) -->
 
-
+<!-- 
 ## Research Areas
 
 <div class="area-grid">
@@ -51,7 +51,7 @@ TMM, MLSP, ICIP -->
     <p>Multimodal models linking sound and vision, such as speech-driven talking faces.</p>
     <p class="area-link">Key paper: TMM 2022 &rarr;</p>
   </a>
-</div>
+</div> -->
 
 ## News
 
@@ -59,6 +59,7 @@ TMM, MLSP, ICIP -->
 
 {: .news-list}
 
+- **2026/12** *service*{: .tag-service} I will be attending [IEEE SLT 2026](https://attend.ieee.org/slt-2026/) and co-chairing the [special session on partially edited audio](https://sites.google.com/view/partially-edited-audio/series/slt-2026). See you there!
 - **2026/11** *award*{: .tag-award} My very-first paper "[One-Class Learning Towards Synthetic Voice Spoofing Detection](https://ieeexplore.ieee.org/document/9417604)" received the **2026 IEEE SPS Signal Processing Letters Best Paper Award**! The award recognizes the best articles published in *IEEE Signal Processing Letters* over the five-year window 2021–2025. I am deeply grateful to my co-authors Fei Jiang and Zhiyao Duan, to the IEEE SPS Awards Board, and to the researchers who nominated our paper.
 - **2026/10** *milestone*{: .tag-milestone} My PhD thesis is available online! [UR Library](https://hdl.handle.net/1802/39224){: .pub-link} [ProQuest](https://www.proquest.com/openview/5d3d04e815fcd3403fc609b3acd85f6d/){: .pub-link}
 - **2026/10** *event*{: .tag-event} I attended [DCASE 2026](https://dcase.community/workshop2026/index) at Tufts and [SANE 2026](https://saneworkshop.org/sane2026/) at MIT. 
