@@ -26,9 +26,11 @@ The campus is in Palaiseau, on the Paris-Saclay innovation cluster south of Pari
 
 ## Prospective PhD Students
 
-I am actively working on securing funding to recruit PhD students. When a funded position becomes available, I will announce it on this page and in the [News](/) section of my homepage.
+PhD students I work with are part of the [ADASP group](https://adasp.telecom-paris.fr/), and I co-supervise PhD students together with colleagues in the group. If you are interested in working with me, feel free to reach out. You are also welcome to contact other professors in ADASP about their open positions. Please mention my name, as co-supervision is possible.
 
-PhD students I work with join the [ADASP group](https://adasp.telecom-paris.fr/) as a whole. In the French system, at least one of a PhD student's official supervisors must hold an *HDR* (*habilitation à diriger des recherches*). I do not hold one yet, so in most cases I co-supervise PhD students together with a senior colleague. You are welcome to reach out to the other professors in ADASP about their open positions. If you are interested in working with me, please mention my name, since co-supervision is often possible.
+Students with external funding, such as government scholarships (e.g., [China Scholarship Council](https://www.csc.edu.cn/)) or industry-funded PhDs through the French [CIFRE](https://www.anrt.asso.fr/fr/le-dispositif-cifre-7844) program, are also welcome to reach out.
+
+New PhD openings will be announced on this page and in the [News](/) section of my homepage.
 
 ## Prospective Master's Students and Interns
 
@@ -44,7 +46,7 @@ If you are applying to a master's program at Télécom Paris or Institut Polytec
 
 ## Postdocs
 
-I do not currently have funding for postdoctoral positions. If you are interested in applying for an external fellowship (e.g., [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)) with me as your host, please reach out well before the deadline with your CV and a short research proposal.
+If you are interested in a postdoc with me, external fellowships are a great route. If you would like to apply for one (e.g., [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)) with me as your host, please reach out well before the deadline with your CV and a short research proposal.
 
 ## Research Collaborations
 
