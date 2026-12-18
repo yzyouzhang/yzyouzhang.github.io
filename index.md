@@ -6,14 +6,14 @@ tagline: "Multimodal Generative AI for Audio"
 
 [//]: # (This project is a slight customization based off of some great work by [NC State University Libraries](https://www.lib.ncsu.edu/. )
 
-*Last Update: 12/12/2026*
+*Last Update: 12/18/2026*
 {: .last-update}
 
 I joined [Télécom Paris](https://www.telecom-paris.fr/en/home) as an Assistant Professor with the [Audio Data Analysis and Signal Processing (ADASP) group](https://adasp.telecom-paris.fr/) at Laboratoire LTCI in November 2026! Before that, I was a Senior Researcher on Spatial Audio and Multimodal AI at [Dolby Laboratories](https://www.dolby.com/). I obtained my PhD from the [Audio Information Research Lab](https://labsites.rochester.edu/air/), University of Rochester, NY, USA. I was fortunate to work with [Prof. Zhiyao Duan](https://hajim.rochester.edu/ece/sites/zduan/) during my PhD. Take a look at [my CV](./You_Neil_Zhang_CV_2026_Nov.pdf).
 
-My research focuses on applied machine learning, particularly in speech and audio processing. My long-term vision is to build human-centric multimodal AI systems for audio, systems that **understand, generate, and adapt speech and audio in ways that are both immersive and trustworthy**. This spans spatial audio, audio-visual learning, and audio deepfake detection, sitting at the intersection of machine listening, multimodal learning, and generative modeling for audio. My research contributions have been showcased at prestigious venues such as ICASSP, WASPAA, Interspeech, SPL, TMM. I received recognition through the Rising Star Program in Signal Processing at IEEE ICASSP 2023, the Graduate Research Fellowship Program from National Institute of Justice, IEEE Signal Processing Society Scholarship, and IEEE WASPAA Best Student Paper Award.
+My research focuses on applied machine learning, particularly in speech and audio processing. My long-term vision is to build human-centric multimodal AI systems for audio, systems that **understand, generate, and adapt speech and audio in ways that are both immersive and trustworthy**. This spans spatial audio, audio-visual learning, and audio deepfake detection, sitting at the intersection of machine listening, multimodal learning, and generative modeling for audio. My research contributions have been showcased at prestigious venues such as ICASSP, WASPAA, Interspeech, SPL, TMM. I received recognition through the Rising Star Program in Signal Processing at IEEE ICASSP 2023, the Graduate Research Fellowship Program from National Institute of Justice, IEEE Signal Processing Society Scholarship, IEEE WASPAA 2025 Best Student Paper Award, and the 2026 IEEE SPS Signal Processing Letters Best Paper Award.
 
-I am open to collaborations. I will be recruiting PhD students starting Fall 2027. Feel free to reach out at [you.zhang@ieee.org](mailto:you.zhang@ieee.org) if you're interested!
+I am open to collaborations. Feel free to reach out at [you.zhang@ieee.org](mailto:you.zhang@ieee.org) if you're interested! Prospective students, please read my [Recruiting](/recruiting/) page first.
 {: .callout}
 
 <!-- Research interests with representative publication:
@@ -59,8 +59,8 @@ TMM, MLSP, ICIP -->
 
 {: .news-list}
 
-- **2026/12** *service*{: .tag-service} I will be attending [IEEE SLT 2026](https://attend.ieee.org/slt-2026/) and co-chairing the [special session on partially edited audio](https://sites.google.com/view/partially-edited-audio/series/slt-2026). See you there!
-- **2026/11** *award*{: .tag-award} My very-first paper "[One-Class Learning Towards Synthetic Voice Spoofing Detection](https://ieeexplore.ieee.org/document/9417604)" received the **2026 IEEE SPS Signal Processing Letters Best Paper Award**! The award recognizes the best articles published in *IEEE Signal Processing Letters* over the five-year window 2021–2025. I am deeply grateful to my co-authors Fei Jiang and Zhiyao Duan, to the IEEE SPS Awards Board, and to the researchers who nominated our paper.
+- **2026/12** *service*{: .tag-service} I attended [IEEE SLT 2026](https://attend.ieee.org/slt-2026/) and co-chaired the [special session on partially edited audio](https://sites.google.com/view/partially-edited-audio/series/slt-2026). Thanks to everyone who joined!
+- **2026/12** *award*{: .tag-award} My very-first paper "[One-Class Learning Towards Synthetic Voice Spoofing Detection](https://ieeexplore.ieee.org/document/9417604)" received the **[2026 IEEE SPS Signal Processing Letters Best Paper Award](https://signalprocessingsociety.org/our-story/news-updates/2026/12/recognizing-excellence-2026-ieee-signal-processing-society-award-recipients)**! The award recognizes the best articles published in *IEEE Signal Processing Letters* over the five-year window 2021–2025. I am deeply grateful to my co-authors Fei Jiang and Zhiyao Duan, to the IEEE SPS Awards Board, and to the researchers who nominated our paper.
 - **2026/10** *milestone*{: .tag-milestone} My PhD thesis is available online! [UR Library](https://hdl.handle.net/1802/39224){: .pub-link} [ProQuest](https://www.proquest.com/openview/5d3d04e815fcd3403fc609b3acd85f6d/){: .pub-link}
 - **2026/10** *event*{: .tag-event} I attended [DCASE 2026](https://dcase.community/workshop2026/index) at Tufts and [SANE 2026](https://saneworkshop.org/sane2026/) at MIT. 
 - **2026/09** *talk*{: .tag-talk} I attended [DAFx 2026](https://dafx26.mit.edu/) at MIT and presented a tutorial with Yoshiki Masuyama, titled "From Neural Fields to Personalized Spatial Audio: A Hands-on Tutorial on HRTF Modeling". [Code](https://github.com/yzyouzhang/dafx2026-hrtf-tutorial){: .pub-link} [Slides](https://yzyouzhang.com/resources/DAFx-HRTF-Tutorial-0901.pdf){: .pub-link}
