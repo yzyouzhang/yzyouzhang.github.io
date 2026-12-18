@@ -4,7 +4,7 @@ layout: page
 excerpt: "Information for prospective students, interns, and collaborators"
 ---
 
-Thank you for your interest in working with me! I am an Assistant Professor in the [Audio Data Analysis and Signal Processing (ADASP) group](https://adasp.telecom-paris.fr/) at [Télécom Paris](https://www.telecom-paris.fr/en/home), Institut Polytechnique de Paris. My research covers spatial audio, audio-visual learning, and audio deepfake detection; see my [Publications](/research/) page for recent work.
+Thank you for your interest in working with me! My research is on **multimodal generative AI for audio**: building human-centric AI systems that understand, generate, and adapt speech and audio in ways that are both immersive and trustworthy. You can find more on my [homepage](/) and recent work on my [Publications](/research/) page.
 
 <nav class="jump-nav"><a href="#where-you-would-work">Where You Would Work</a><a href="#before-you-reach-out">Before You Reach Out</a><a href="#prospective-phd-students">PhD Students</a><a href="#prospective-masters-students-and-interns">Master's Students & Interns</a><a href="#postdocs">Postdocs</a><a href="#research-collaborations">Collaborations</a><a href="#talks-and-service">Talks & Service</a></nav>
 
