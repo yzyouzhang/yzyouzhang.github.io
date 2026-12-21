@@ -30,7 +30,9 @@ PhD students I work with are part of the [ADASP group](https://adasp.telecom-par
 
 Students with external funding, such as government scholarships (e.g., [China Scholarship Council](https://www.csc.edu.cn/)) or industry-funded PhDs through the French [CIFRE](https://www.anrt.asso.fr/fr/le-dispositif-cifre-7844) program, are also welcome to reach out.
 
-New PhD openings will be announced on this page and in the [News](/) section of my homepage.
+For admission requirements, deadlines, and funding, please see the [IP Paris PhD programs page](https://www.ip-paris.fr/en/education/phd-programs).
+
+New PhD openings will be announced on this page and on my homepage.
 
 ## Prospective Master's Students and Interns
 
