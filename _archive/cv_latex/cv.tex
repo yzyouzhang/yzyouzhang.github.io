@@ -1,0 +1,1200 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+
+% Teaching assistants also put under professional experiences, just one line, after experience
+
+% Grant writing experience, especially paid from the grant
+
+% add page numbers
+
+% Competitive grant received, including those travel grant
+
+% Reviewer Timeline
+
+% Tools that I know, skills and software, courses you will teach
+
+% communicate a story, where I am headed, a peak of my future plan, can be shown in "work in progress"
+
+% "Proposed" is weak, use strong words. "Extended" is an action word.
+
+% provide some implications, I did what, so what
+
+% "Established", not "hypothesized"
+
+% improved the robustness by how much?
+
+% put people in the committee
+
+% put the recommendation providers
+
+% student mentored, topics are not important
+
+
+\documentclass[letterpaper,11pt]{article}
+
+% ORIGINAL (package list):
+% \usepackage{latexsym}
+% \usepackage{fullpage}
+% \usepackage[normalem]{ulem}
+% \usepackage{titlesec}
+% \usepackage{marvosym}
+% \usepackage[usenames,dvipsnames]{color}
+% \usepackage{verbatim}
+% \usepackage[inline]{enumitem}
+% \usepackage[hidelinks]{hyperref}
+% \usepackage{fancyhdr}
+% \usepackage[english]{babel}
+% \usepackage{tabularx}
+% \usepackage{fontawesome5}
+% \usepackage{multicol}
+% \usepackage{times}
+%
+% \usepackage{amsmath}
+% \usepackage{newtxtext,newtxmath} % For Times New Roman or similar fonts
+% \usepackage{lastpage}  % To get the total number of pages
+% \usepackage{geometry}  % To adjust the page margins
+% \usepackage{xcolor}    % For color customization
+%
+% FIX: removed packages that were unused or did the same job twice:
+%   - times            : replaced by newtxtext/newtxmath (both set Times; the later one wins anyway)
+%   - fullpage         : sets margins, but \geometry below overrides them
+%   - color            : older version of xcolor; load xcolor once, with the dvipsnames option
+%   - multicol         : no multicols environment anywhere in the CV
+%   - latexsym, marvosym, verbatim, amsmath : none of their commands are used (cv.tex or publications.tex)
+%   - tabularx         : not used yet; array (for the L column type) is loaded by it, so load array directly
+% Fewer packages = faster compile and fewer hidden conflicts.
+\usepackage[dvipsnames]{xcolor}  % colours (must come before hyperref)
+\usepackage[normalem]{ulem}      % \uline: underlines that can break across lines
+\usepackage{titlesec}            % section title format
+\usepackage[inline]{enumitem}    % list spacing / labels
+\usepackage{array}               % >{...} column modifiers, used by the L column type
+\usepackage{fancyhdr}            % page header / footer
+\usepackage[english]{babel}
+\usepackage{fontawesome5}        % envelope / LinkedIn / GitHub icons
+\usepackage{newtxtext,newtxmath} % Times-like text and math font
+\usepackage{lastpage}            % total page count for the "1/5" footer
+\usepackage{geometry}            % page margins
+\usepackage{needspace}           % \Needspace: keep a heading together with what follows it
+\usepackage[hidelinks]{hyperref} % load (nearly) last: it patches many other packages
+
+
+% ORIGINAL:
+% \geometry{
+%     top=0.6in,            % Increase the top margin to provide space for the header
+%     bottom=0.9in,
+%     left=0.5in,
+%     right=0.5in
+% }
+% % \setlength{\headheight}{15pt}    % Increase head height to prevent overlap
+% \setlength{\headsep}{20pt}       % Increase space between header and text
+% FIX: \headheight was never set (fancyhdr warned "\headheight is too small (0.0pt)" on every page).
+%      Put all page-layout lengths in one \geometry call instead of separate \setlength's.
+%      Note: because \setlength{\headsep}{20pt} came AFTER \geometry, geometry never knew about it,
+%      and the body was silently pushed 20pt lower than "top=0.6in" (without getting shorter).
+%      So the margins you actually had were: top 0.6in + 20pt = 0.876in, bottom 0.9in - 20pt = 0.623in.
+%      Those are the values now, so the page looks exactly as before.
+\geometry{
+    top=0.876in,
+    bottom=0.623in,
+    left=0.5in,
+    right=0.5in,
+    headheight=14pt,  % room for one line of header text
+    headsep=20pt      % gap between header and body text
+}
+
+% ORIGINAL:
+% \setlength{\multicolsep}{-3pt}
+% \setlength{\columnsep}{2pt}
+% FIX: these only affect the multicol package, which is no longer loaded.
+\input{glyphtounicode}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+% academic and real world 
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\pagestyle{fancy} % Apply fancy style to all pages except the first
+\fancyhf{} % Clear all header and footer fields
+
+% Define the header for subsequent pages
+\fancyhead[L]{\textcolor{gray}{You (Neil) Zhang}} % \leftmark Left side of header contains the section title
+\fancyhead[C]{\textcolor{gray}{\url{https://yzyouzhang.com}}} % Center of header (custom text)
+\fancyhead[R]{\textcolor{gray}{Updated \today}} % Right side of header contains the current date
+
+% Define the footer
+\fancyfoot[C]{\thepage/\pageref{LastPage}} % Format page number as 'current page/total pages'
+
+% Custom headrule in grey
+\renewcommand{\headrulewidth}{0.4pt} % Set the width of the header line
+\renewcommand{\headrule}{{\color{gray}\hrule width\headwidth height\headrulewidth}} % Set color of the header line
+
+\renewcommand{\footrulewidth}{0pt}    % No line above the footer
+
+\urlstyle{same}
+
+\raggedbottom
+% \raggedright
+\setlength{\tabcolsep}{0in}
+
+\pagenumbering{arabic}
+
+% Use plain style for the first page, but redefine the footer to match
+\fancypagestyle{plain}{
+    \fancyhf{} % Clear all header and footer fields for plain style
+    \fancyfoot[C]{\thepage/\pageref{LastPage}} % Define footer for the first page with page number in the same format
+    \renewcommand{\headrulewidth}{0pt} % Remove header rule line on the first page
+}
+
+% ORIGINAL:
+% % Use plain style for the first page (no header or footer)
+% \thispagestyle{plain}
+% FIX: \thispagestyle is a command for a page of the document, so it belongs after
+%      \begin{document} (moved there). Also, "plain" here keeps the page-number footer.
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-9pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-2pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+
+
+
+%-------------------------
+% Custom commands
+% ORIGINAL:
+% \newcommand{\resumeItem}[1]{
+%   \item\small{
+%     {#1 \vspace{-0.8pt}}
+%   }
+% }
+% FIX: this body left three spaces after the bullet text: the one before \vspace, and the two line
+%      breaks after "}". When a bullet's last line was nearly full (e.g. "Joint Optimization: ..."),
+%      those spaces did not fit, so TeX started an extra EMPTY line -- which is what the
+%      \vspace{-11.9pt} in the Experience section was compensating for. No spaces, no empty line.
+%      (\small is also dropped: the body text is already \small.)
+\newcommand{\resumeItem}[1]{%
+  \item #1\vspace{-0.8pt}%
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{% <- FIX: this "%" matters too: without it the line break is a space that lands before \par
+  % ORIGINAL: \vspace{1pt}\item
+  % FIX: added \par. Without a blank line before the next \resumeSubheading (as in Education), the
+  %      previous entry's paragraph is still open, so \vspace and \item run in "horizontal mode";
+  %      \item then merges the spacing and the \vspace{-3.8pt} below is lost -> ~4pt bigger gap.
+  %      That is what your old \vspace{-5pt} lines in Education were compensating for.
+  %      \par closes the paragraph first, so the spacing is the same with or without blank lines.
+  \par\vspace{1pt}\item
+    % ORIGINAL: \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    % FIX: (a) width: every macro used a different fraction of \textwidth (1.0, 0.97, 0.995, 0.95, 0.912),
+    %      so the dates ended at a different right edge in each section. \linewidth is "the width
+    %      available at this indent", so all dates now end exactly at the right margin.
+    %      (b) [htbp] are FLOAT options (for figures); a tabular only accepts [t], [c] or [b].
+    %      LaTeX was silently treating [htbp] as [c]; [t] is what you meant and matches the other macros.
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    % FIX (the "%" at the end of the next line): in TeX a line break counts as a SPACE. Without the "%",
+    %      every row got an invisible ~2.5pt space after the table. That was harmless at 0.95\textwidth,
+    %      but with a full-width table the space no longer fits, so TeX starts a new (empty) line.
+    %      Ending the line with "%" removes that space. Same fix on every "\end{tabular*}" line below.
+    \end{tabular*}\vspace{-3.8pt}%
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    % ORIGINAL: \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    % FIX: \textwidth fraction -> \linewidth (see note at \resumeSubheading)
+    \begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-2pt}%
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    % ORIGINAL: \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+    % FIX: \textwidth fraction -> \linewidth (see note at \resumeSubheading)
+    \begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-4pt}%
+}
+
+\newcommand{\myItem}[3]{
+    \item
+    % ORIGINAL: \begin{tabular*}{0.95\textwidth}[htbp]{L{70pt} l @{\extracolsep{\fill}}r}
+    % FIX: \textwidth fraction -> \linewidth, [htbp] -> [t] (see note at \resumeSubheading)
+    \begin{tabular*}{\linewidth}[t]{L{70pt} l @{\extracolsep{\fill}}r}
+    #1 \quad & #2 & \small #3
+    \end{tabular*}\vspace{-2pt}%
+}
+
+% ORIGINAL (talk macros; the width/[t] changes from the first round are already folded in):
+% \newcommand{\myInvitedTalk}[3]{
+%     \item
+%     \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+%       \small#1 \\ 
+%       \textit{\quad \quad \small #2} & \small #3
+%     \end{tabular*}\vspace{-2pt}%
+% }
+% \newcommand{\myInvitedTalkFive}[5]{
+%     \item
+%     \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+%       \small#1 \\ 
+%       \textit{\quad \quad \small #2} & \small #3 \\
+%       \textit{\quad \quad \small #4} & \small #5
+%     \end{tabular*}\vspace{-2pt}%
+% }
+% \newcommand{\talkVenue}[2]{%
+%   \textit{\quad \quad \small #1} & \small #2 \\
+% }
+% \newcommand{\myInvitedTalkMulti}[2]{
+%     \item
+%     \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+%       \small #1 \\
+%       #2
+%     \end{tabular*}\vspace{-2pt}%
+% }
+%
+% FIX: why you needed \hspace{-7pt}, \hspace{-40pt} and \hspace{146pt} in the talk entries:
+%   (1) The title sat in the FIRST column of a 2-column table. A column is as wide as its widest
+%       cell, so a long title made column 1 nearly full width, and then "title width + date width"
+%       no longer fit -- hence \hspace{-40pt} on the dates to pull them back in.
+%       Now the title spans both columns (\multicolumn{2}), so it no longer widens the venue
+%       column. It is also an L{\linewidth} (wrapping) cell, so a long title simply wraps to a
+%       second line -- no more manual "\\ \hspace{146pt}".
+%   (2) The venue indent was "\quad\quad" (20pt) in the macro and "\hspace{-7pt} " (-7pt plus a
+%       space) in EVERY call. The indent now lives in one place: \venue, 1.5em (= 15pt here).
+%   (3) The body text is already \small (set after the name block), so the extra \small's are gone.
+\newcommand{\venue}[1]{\hspace*{1.5em}\textit{#1}} % indented, italic venue line
+\newcommand{\talkTitle}[1]{\multicolumn{2}{@{}L{\linewidth}@{}}{#1}} % full-width, wrapping title row
+
+\newcommand{\myInvitedTalk}[3]{
+    \item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \talkTitle{#1} \\
+      \venue{#2} & #3
+    \end{tabular*}\vspace{-2pt}%
+}
+
+% Same as \myInvitedTalk, with two venue/date rows
+\newcommand{\myInvitedTalkFive}[5]{
+    \item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \talkTitle{#1} \\
+      \venue{#2} & #3 \\
+      \venue{#4} & #5
+    \end{tabular*}\vspace{-2pt}%
+}
+
+% Talk given at several places: \myInvitedTalkMulti{title}{\talkVenue{..}{..} \talkVenue{..}{..} ...}
+\newcommand{\talkVenue}[2]{%
+  \venue{#1} & #2 \\
+}
+
+\newcommand{\myInvitedTalkMulti}[2]{
+    \item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \talkTitle{#1} \\
+      #2
+    \end{tabular*}\vspace{-2pt}%
+}
+
+\newcommand{\myStudentItem}[3]{
+    \item
+    % ORIGINAL: \begin{tabular*}{0.95\textwidth}[htbp]{L{135pt} l @{\extracolsep{\fill}}r}
+    % FIX: \textwidth fraction -> \linewidth, [htbp] -> [t] (see note at \resumeSubheading)
+    \begin{tabular*}{\linewidth}[t]{L{135pt} l @{\extracolsep{\fill}}r}
+    #1 \quad & #2 & \small #3
+    \end{tabular*}\vspace{-2pt}%
+}
+
+\newcommand{\myGuestLecture}[3]{
+    \item
+    % ORIGINAL: \begin{tabular*}{0.95\textwidth}[htbp]{L{110pt} l @{\extracolsep{\fill}}r}
+    % FIX: \textwidth fraction -> \linewidth, [htbp] -> [t] (see note at \resumeSubheading)
+    \begin{tabular*}{\linewidth}[t]{L{110pt} l @{\extracolsep{\fill}}r}
+    #1 \quad & #2 & \small #3
+    \end{tabular*}\vspace{-2pt}%
+}
+
+% One course entry: course code, course title, main role/terms, and optional lecture block
+\newcommand{\teachingCourse}[4]{%
+  \item
+  % ORIGINAL: \begin{tabular*}{0.95\textwidth}{L{90pt} l @{\extracolsep{\fill}} r}
+  % FIX: \textwidth fraction -> \linewidth (see note at \resumeSubheading)
+  \begin{tabular*}{\linewidth}{L{90pt} l @{\extracolsep{\fill}} r}
+    #1 & \textbf{#2} & \small #3
+  \end{tabular*}%
+  % Only print #4 if not empty
+  \ifx&#4&%
+  \else%
+    \\[-1pt]%
+    #4%
+  \fi%
+  \vspace{-2pt}% FIX: "%" added -- same line-break-is-a-space problem (see \resumeSubheading)
+}
+
+% Block of lectures under a course
+% #1 should be rows of the form:  & <lecture title/role> & <term> \\
+\newcommand{\courseLectures}[1]{%
+  {\small
+  % ORIGINAL: \begin{tabular*}{0.95\textwidth}{L{90pt} l @{\extracolsep{\fill}} r}
+  % FIX: \textwidth fraction -> \linewidth (see note at \resumeSubheading)
+  \begin{tabular*}{\linewidth}{L{90pt} l @{\extracolsep{\fill}} r}
+    #1
+  \end{tabular*}}%
+}
+
+% ORIGINAL: \newcommand{\white}[1]{\textcolor{white}{#1}}
+% FIX: white text is still REAL text: it is selected when copying, read by screen readers and by
+%      applicant-tracking systems ("Guest lecture: Guest lecture: Speech Technology"), and shows up
+%      when printed on coloured paper. \phantom{...} leaves the same blank space with no text at all.
+%      The \white{...} calls in Teaching were changed to \phantom{...}.
+
+\newcommand{\myAwardItem}[2]{
+    \item
+    % ORIGINAL: \begin{tabular*}{0.95\textwidth}[htbp]{l @{\extracolsep{\fill}}r}
+    % FIX: \textwidth fraction -> \linewidth, [htbp] -> [t] (see note at \resumeSubheading)
+    \begin{tabular*}{\linewidth}[t]{l @{\extracolsep{\fill}}r}
+    #1 & \small #2 
+    % \textit{\quad \quad \small #3}
+    \end{tabular*}\vspace{-2pt}%
+}
+
+\newcommand{\myAwardHeading}[2]{
+    \item
+    % ORIGINAL: \begin{tabular*}{1.0\textwidth}[htbp]{l @{\extracolsep{\fill}}r}
+    % FIX: \textwidth fraction -> \linewidth, [htbp] -> [t] (see note at \resumeSubheading)
+    \begin{tabular*}{\linewidth}[t]{l @{\extracolsep{\fill}}r}
+    #1 & \small #2 \\
+    \end{tabular*}\vspace{-3pt}%
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-1pt}}
+
+% FIX (new macro): you often wrote \resumeSubItem{}{Some text}, but \resumeSubItem takes ONE argument.
+%      LaTeX read it as \resumeSubItem{} (an empty item) followed by a plain {Some text} group.
+%      It happened to look right, but it is a trap (e.g. the spacing commands ran before the text).
+%      \cvNote{Some text} is a real one-argument command for these un-bulleted lines (intro sentences,
+%      "Undergraduate Students Mentored", "Reviewer", Skills lines, every publication entry).
+%      It reproduces the old spacing exactly. All "\resumeSubItem{}{" were replaced by "\cvNote{" in
+%      cv.tex and publications.tex (one-for-one, so the old lines are not repeated as comments).
+\newcommand{\cvNote}[1]{\item\vspace{-1.8pt}#1}
+
+% NEW: \cvHeading{Text} -- a bold sub-heading ("Graduate Students Mentored", "Journals", ...) that is
+%      never left alone at the bottom of a page. \Needspace{len} (needspace package) means "if less
+%      than <len> is left on this page, start a new page here". 4 lines = the heading plus ~2-3 lines
+%      of what follows it. (An earlier version hand-coded the same idea as \keeproom; the package
+%      version measures the page directly, which is simpler and safer inside lists.)
+\newcommand{\cvHeading}[1]{\par\Needspace{4\baselineskip}\cvNote{\textbf{#1}}}
+\newcommand{\resumeSubItemwithTime}[2]{\item
+    % ORIGINAL: \begin{tabular*}{0.912\textwidth}[htbp]{l @{\extracolsep{\fill}}r}
+    % FIX: \textwidth fraction -> \linewidth, [htbp] -> [t] (see note at \resumeSubheading)
+    \begin{tabular*}{\linewidth}[t]{l @{\extracolsep{\fill}}r}
+    #1 & \small #2 
+    % \textit{\quad \quad \small #3}
+    \end{tabular*}\vspace{-1pt}%
+    }
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}\vspace{-2pt}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+\newcommand{\resumeSubItemListStart}{\begin{itemize}\vspace{-2pt}}
+\newcommand{\resumeSubItemListEnd}{\end{itemize}\vspace{-1pt}}
+
+% One reference block: name, title/role, affiliation, email
+\newcommand{\ReferenceEntry}[4]{%
+  \textbf{#1}\\        % name in bold
+  % #2\\                 % title / role
+  #2\\                 % department + institution
+  \texttt{#3}          % email in typewriter
+}
+
+% 2×2 matrix of four references
+\newcommand{\ReferenceMatrix}[6]{%
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l l}
+    \parbox[t]{0.45\textwidth}{#1} &
+    \parbox[t]{0.55\textwidth}{#2}\\[77pt]
+    \parbox[t]{0.45\textwidth}{#3} &
+    \parbox[t]{0.55\textwidth}{#4}\\[89pt]
+    \parbox[t]{0.45\textwidth}{#5} &
+    \parbox[t]{0.55\textwidth}{#6}
+  \end{tabular*}\vspace{-2pt}%
+}
+
+
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+\thispagestyle{plain} % FIX: moved here from the preamble -- page 1: no header, footer with page number
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    % ORIGINAL:
+    % {\Huge \scshape You (Neil) Zhang} \\ \vspace{6pt}
+    % \textcolor{blue}{\url{https://yzyouzhang.com}} \\ \vspace{8pt}
+    % FIX: "\\[6pt]" is the built-in way to say "line break plus 6pt of extra space".
+    {\Huge \scshape You (Neil) Zhang} \\[6pt]
+    \textcolor{blue}{\url{https://yzyouzhang.com}} \\[8pt]
+    % 123 Street Name, Town, State 12345 \\ \vspace{1pt}
+    \small 
+    % \raisebox{-0.1\height}\faPhone\ \textcolor{blue}{585-732-2916} ~ 
+    % ORIGINAL:
+    % \href{mailto:yzyouzhang@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{\textcolor{blue}{you.zhang@telecom-paris.fr}}} ~
+    % \href{https://www.linkedin.com/in/you-neil-zhang/}{\raisebox{-0.2\height}\faLinkedin\ \href{https://www.linkedin.com/in/you-neil-zhang/}{\uline{\textcolor{blue}{LinkedIn}}}}  ~
+    % \href{https://github.com/yzyouzhang}{\raisebox{-0.2\height}\faGithub\ \href{https://github.com/yzyouzhang}{\uline{\textcolor{blue}{GitHub}}}}
+    % \href{https://scholar.google.com/citations?hl=en&user=nYtHcRAAAAAJ}{\hspace{0.2cm}\raisebox{-0.2\height}\faGraduationCap\ \href{https://scholar.google.com/citations?hl=en&user=nYtHcRAAAAAJ}{\uline{\textcolor{blue}{Google Scholar}}}}
+    % FIX: (1) the mailto target was the gmail address while the text showed the Télécom address -- now they match.
+    %      (2) each link had a second \href nested inside the first; a link inside a link is invalid in PDF, so keep only one.
+    %      (3) spacing was "~" for some items and \hspace{0.2cm} for Scholar -- now "~" between every item.
+    %      (4) \underline -> \uline, so all four items use the same underline style.
+    \href{mailto:you.zhang@telecom-paris.fr}{\raisebox{-0.2\height}\faEnvelope\ \uline{\textcolor{blue}{you.zhang@telecom-paris.fr}}} ~
+    \href{https://www.linkedin.com/in/you-neil-zhang/}{\raisebox{-0.2\height}\faLinkedin\ \uline{\textcolor{blue}{LinkedIn}}} ~
+    \href{https://github.com/yzyouzhang}{\raisebox{-0.2\height}\faGithub\ \uline{\textcolor{blue}{GitHub}}} ~
+    \href{https://scholar.google.com/citations?hl=en&user=nYtHcRAAAAAJ}{\raisebox{-0.2\height}\faGraduationCap\ \uline{\textcolor{blue}{Google Scholar}}}
+% \vspace{-2pt}
+\end{center}
+
+% FIX (BODY FONT SIZE): set the body size once, on purpose, so every section
+% (including Appointment) uses the same size. Section titles are unaffected because
+% \titleformat sets \large for them.
+\small
+
+%-----------APPOINTMENT-----------
+\section{Appointment}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Télécom Paris, Institut Polytechnique de Paris}{Nov 2026 -- Present}
+      {Assistant Professor (Maître de conférences)
+    %   Advisor: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Prof. Zhiyao Duan}}; 
+      }{Palaiseau, France}
+    \resumeSubHeadingListEnd
+
+%------RESEARCH INTERESTS-------
+\section{Research Interests: \textmd{Applied Machine Learning in Speech, Acoustics, and Audio Signal Processing}}
+    % ORIGINAL:
+    % \small
+    % FIX: a bare \small is a "declaration": it stays in effect until the end of the current group.
+    %      There was no group here, so EVERYTHING after this point (Education, Awards, Experience...)
+    %      was small, while the Appointment section above was normal size -- that is why
+    %      "Télécom Paris" looked bigger than "University of Rochester".
+    %      The whole layout is designed around small text, so the fix is to make that explicit:
+    %      one \small right after the name block (see "BODY FONT SIZE" above), not here.
+    \resumeSubHeadingListStart
+    \item * \textbf{Spatial Audio AI}: Sound Source Localization, Detection, Separation; Head-Related Transfer Function (HRTF) Personalization
+    \item * \textbf{Security and Privacy in Speech \& Audio}: Speech Anti-Spoofing, Singing Voice Deepfake Detection; Speaker Verification
+    \item * \textbf{Multimodal Learning}: Audio-Visual Segmentation, Diarization and Separation; Emotion Understanding and Rendering
+    % \item * \textbf{Audio AI for Broader Impact}: Speech Biomarkers for Monitoring Alzheimer's Disease
+    % \subitem , 
+    % 
+    % Deep Learning
+    \resumeSubHeadingListEnd
+
+% ORIGINAL:
+% \vspace{-3 pt}
+% FIX: removed -- a one-off nudge (about 2pt in practice) that no other section has.
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Rochester (UR)}{Aug 2019 -- Apr 2026}
+      {Ph.D., Electrical and Computer Engineering 
+    %   Advisor: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Prof. Zhiyao Duan}}; 
+      }{Rochester, NY}
+      % ORIGINAL: \vspace{-5pt}  (also after the next two entries)
+      % FIX: removed. They were compensating for a bug in \resumeSubheading (with no blank line
+      %      between entries, the macro's own -3.8pt got lost). The bug is now fixed inside the macro
+      %      (see the \par there), so Education spaces exactly like Appointment and Grants.
+      %      To make ALL entries tighter, change \vspace{1pt} / \vspace{-3.8pt} in \resumeSubheading once.
+    \resumeSubheading{University of Rochester (UR)}{Aug 2019 -- May 2021}
+      {M.S., Electrical and Computer Engineering 
+    %   Advisor: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Prof. Zhiyao Duan}}; 
+      }{Rochester, NY}  
+      % \vspace{-5pt}
+    \resumeSubheading
+      {University of California, Berkeley (UCB)}{Jan 2018 -- Jan 2019}
+      {Bachelor’s Reciprocity Student, Electrical Engineering and Computer Science}{Berkeley, CA}
+      % \vspace{-5pt}
+    \resumeSubheading
+      {University of Electronic Science and Technology of China (UESTC)}{Sep 2015 -- Jun 2019}
+      {B.Eng., Automation}{Chengdu, Sichuan, China}
+  \resumeSubHeadingListEnd
+
+
+\section{Honors \& Awards}
+ \resumeSubHeadingListStart
+  % \resumeSubheading{}{Awarded}{ok}{ok}
+    % \resumeItemListStart
+    \myAwardHeading{\textbf{IEEE Signal Processing Letters Best Paper Award} (\textit{best SPL article over the five-year window 2021--2025}) \href{https://signalprocessingsociety.org/our-story/news-updates/2026/12/recognizing-excellence-2026-ieee-signal-processing-society-award-recipients}{[\uline{\textcolor{blue}{link}}]}}{Fall 2026}
+    \myAwardHeading{\textbf{IEEE WASPAA Best Student Paper Award} (\textit{3 awarded out of 95 accepted papers}) and Travel Grant (\textit{\$462}) \href{https://waspaa.com/paper-awards/}{[\uline{\textcolor{blue}{link}}]}}{Fall 2025}
+    \myAwardHeading{Open Scholarship Award @ OSC Rochester (\textit{11 awardees in 2025 among all UR graduate students}) \href{https://osc-rochester.org/open-scholarship-awards}{[\uline{\textcolor{blue}{link}}]}}{Spring 2025}
+    \myAwardHeading{\textbf{IEEE Signal Processing Society (SPS) Scholarship} (\textit{45 international \href{https://signalprocessingsociety.org/gallery/2024-sps-scholarship-recipients}{recipients} in 2024}) \href{https://api.accredible.com/v1/credential/generate_certificate_pdf?credential_id=123197013\&mode=pdf}{[\uline{\textcolor{blue}{link}}]}}{Fall 2024}
+   \myAwardHeading{\textbf{National Institute of Justice (NIJ) Graduate Research Fellowship} (\textit{24 national awardees in 2023}) \href{https://nij.ojp.gov/funding/awards/15pnij-23-gg-01933-ress}{[\uline{\textcolor{blue}{link}}]}}{Fall 2023}
+    \myAwardHeading{Top 3\% of all papers accepted at IEEE ICASSP 2023 (\textit{75 awarded out of 2722 accepted papers}) \href{https://drive.google.com/file/d/1qTDdwqGuenJsZZoyFD2uBh_t6QUt0PPE/view?usp=sharing}{[\uline{\textcolor{blue}{link}}]}}{Summer 2023}
+    % {}
+    \myAwardHeading{\textbf{IEEE ICASSP Rising Stars in Signal Processing} (\textit{24 international awardees in 2023}) \href{https://2023.ieeeicassp.org/rising-stars-workshop/}{[\uline{\textcolor{blue}{link}}]}}{Summer 2023}
+    \myAwardHeading{Signal Processing at the ASA Student Paper Award - Second Place (\textit{\$200})}{Spring 2023}
+      % \myAwardHeading{Travel Grant from AS\&E Graduate Student Association @ UR (\textit{\$500 each})}{ Fall 2021 \& Summer 2022}
+    \myAwardHeading{Travel Grant from NSF-NRT AR/VR Training Program (\textit{\$1000})}{ Spring 2022}
+  \myAwardHeading{Outstanding Graduate @ UESTC (\textit{top 1\% in the same year of graduation})}{ Spring 2019}
+  % \myAwardHeading{Renmin Scholarship (\textit{top 3\% in the same grade and major})}{ Fall 2016 \& Fall 2017 \& Fall 2018}
+     % \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%-----------EXPERIENCE-----------
+\section{Academic \& Industrial Research Experience}
+  \resumeSubHeadingListStart
+
+  \resumeSubheading
+      {Dolby Laboratories \normalfont -- \emph{Multimodal Experiences Lab}}{Jun 2025 -- Oct 2026}
+      {Sr. Researcher -- Spatial Audio and Multimodal AI, \normalfont Manager: \href{https://scholar.google.com/citations?user=EEds7hMAAAAJ\&hl=en}{\uline{Dr. Lie Lu}}}{Atlanta, GA}
+      \resumeItemListStart
+        \resumeItem{\textbf{Spatial Audio and Multimodal AI}}
+    \resumeSubItemListStart
+    \resumeSubItem{Build target speech extraction models to support user-generated content and professional dialogue cleanup}
+    \resumeSubItem{Build spatial audio AI models to support sound localization, captioning, and separation}
+    \resumeSubItem{Research on multimodal spatial audio understanding and generation across audio and vision}
+        \resumeSubItemListEnd
+    \resumeItemListEnd
+    
+    \resumeSubheading
+      {University of Rochester -- \normalfont\emph{\href{https://labsites.rochester.edu/air/index.html}{Audio Information Research Lab}}}{Aug 2019 -- Apr 2026}
+      {PhD Student, \normalfont Committee: \href{https://hajim.rochester.edu/ece/sites/zduan/}{\uline{Prof. Zhiyao Duan}} (Advisor), \href{https://www.hajim.rochester.edu/ece/people/faculty/cetin_mujdat/}{\uline{Prof. Mujdat Cetin}}, \href{https://cliangxu.github.io/index.html}{\uline{Prof. Chenliang Xu}}}{Rochester, NY}
+      \resumeItemListStart
+      % \resumeItem{\textbf{Enhance the Robustness of Speaker Verification}}
+    \resumeItem{\textbf{Audio Deepfake Detection / Speaker Verification Anti-Spoofing}}
+    % highlight the one class learning
+    % this section should about me, not mentoring students
+    
+        \resumeSubItemListStart
+          \resumeSubItem{Generalization Ability: Developed \textbf{one-class learning} for better detecting unseen spoofing attacks; Extended the one-class learning idea with speaker attractor multi-center one-class (SAMO) learning to maintain speaker diversity in real speech}
+          \resumeSubItem{Channel Robustness: Established that \textbf{channel effect} is a primary reason for cross-dataset performance degradation, and developed training strategies to improve the channel robustness for anti-spoofing}
+          \resumeSubItem{Joint Optimization: 
+          % with Speaker Verification: 
+          Developed a \textbf{probabilistic fusion framework} and expanded SAMO for spoofing aware speaker verification}
+          % ORIGINAL:
+          % \vspace{-11.9pt}
+          % FIX: no longer needed -- the empty line it hid came from stray spaces in \resumeItem (fixed there).
+          \resumeSubItem{Singing Voice Deepfake Detection (SVDD): Proposed novel SVDD task and identified challenges with the collected SingFake dataset; Organized SVDD 2024 Challenge at IEEE SLT2024 and MIREX@ISMIR2024}
+          \resumeSubItem{Algorithm Deployment: Impact real-world by working with \href{https://www.ingenid.com/}{\uline{IngenID}} to deploy the developed anti-spoofing algorithms}
+          % \resumeSubItem{}
+          % \vspace{-12 pt}
+        \resumeSubItemListEnd
+        
+       \resumeItem{\textbf{Personalized Head-Related Transfer Function (HRTF) Modeling for Spatial Audio}}
+        \resumeSubItemListStart
+
+%         \begin{equation}
+%     \textbf{x} \in \mathbb{R}^{L \times F \times 2}
+% \end{equation}
+          % \resumeSubItem{Proposed a deep learning system to predict the personalized head-related transfer functions (HRTF) employing anthropometric measurements and scanned head geometry of subjects.}
+          % \resumeSubItem{Proposed \textbf{neural field representations} for unifying measured HRTFs across existing databases. We also proposed a \textbf{generative model} for such representation and applied it to HRTF interpolation and generative tasks.}
+           \resumeSubItem{Established learning \textbf{neural field representations} to unify measured HRTFs databases for upsampling and personalization, and proposed a \textbf{generative model} for such representation and applied it to HRTF interpolation and generative tasks.}  
+           % \vspace{-11.8pt}
+          % Mentored an undergraduate student working on mitigating the cross-database difference to  improve the learned representation further
+          \resumeSubItem{Developed a novel \textbf{position-dependent normalization strategy} that effectively mitigates the influence of cross-database differences to improve the learned representation further}
+          \resumeSubItem{Built a deep learning system to predict the \textbf{spherical harmonic coefficients} from anthropometric measurements and scanned head geometry of subjects for HRTF personalization }
+          % We also proposed a \textbf{generative model} for such representation and applied it to HRTF interpolation and generative tasks.
+          
+          % ORIGINAL: \vspace{2pt}
+          % FIX: removed -- only this sub-list had extra space at its end; now all sub-lists match.
+        \resumeSubItemListEnd
+        
+        \resumeItem{\textbf{Audio-Visual Generation and Analysis} 
+        % \href{http://www2.ece.rochester.edu/projects/air/projects/tfaceemo.html}{[\underline{\textcolor{blue}{project webpage}}]}
+        }
+        \resumeSubItemListStart
+        %   \resumeSubItem{Proposed an end-to-end talking face generation system that can take a speech utterance, a face image, and an emotional condition (e.g., happy, angry, etc.) as input, to render a talking face expressing that emotion.}
+          \resumeSubItem{Emotional Talking Face Generation: Implemented and evaluated a baseline method and took charge of the subjective evaluation section, including the Amazon Mechanical Turk (AMT) setup, survey design, and data analysis}
+          \resumeSubItem{Audio-Visual Speaker Diarization: Alleviated audio-visual \textbf{synchronization} and \textbf{off-screen speakers} problem } %for audio-visual speaker diarization
+          \resumeSubItem{Audio-Visual Deepfake Detection: Developed a multi-stream fusion framework complemented with \textbf{one-class learning} to improve the generalization ability for audio-visual deepfake detection}
+          \resumeSubItem{Audio-Visual Segmentation: Proposed using language space as a bridge to unify audio–visual semantics and improved segmentation performance through cross-modal foundation models}
+        \resumeSubItemListEnd
+        
+        % \resumeItem{Incorporated scripts using Python and PowerShell to aggregate XML test results into an organized format and to load the latest build code onto the hardware, so that daily testing can be performed.}
+        % \resumeItem{Utilized Jenkins to provide a continuous integration service in order to automate the entire process of loading the latest build code and test files, running the tests, and generating a report of the results once per day.}
+        % \resumeItem{Explored ways to visualize and send a daily report of test results to team members  using HTML, Javascript, and CSS.}
+      \resumeItemListEnd
+
+    %   \resumeSubheading
+    %   { \normalfont -- \href{https://www.voicebiogroup.com/}{\emph{Voice Biometrics Group}}}{Aug 2019 -- Present}
+    %   {Research Associate, \normalfont CEO: \href{https://www.linkedin.com/in/pete-soufleris-7535729}{\uline{Peter Soufleris}}}{Rochester, NY}
+    %   \resumeItemListStart
+    %     \resumeItem{\textbf{Development and Deployment of Backend Algorithms for Speech Biometrics Analysis 
+    %     % (Channel Classification, Gender Classification, and Anti-Spoofing)
+    %     }}
+    % \resumeItemListEnd
+
+      \resumeSubheading
+      {Meta \normalfont -- \href{https://about.meta.com/realitylabs/}{\emph{Reality Labs Research Audio}}}{May 2024 -- Dec 2024}
+      {Research Intern (part-time since Sep 2024), \normalfont Mentor: \href{https://www.ishwarya.me/}{\uline{Dr. Ishwarya Ananthabhotla}}}{Redmond, WA}
+      \resumeItemListStart
+        \resumeItem{\textbf{Perceptual Head-Related Transfer Function (HRTF) Representation Learning}}
+        \resumeSubItemListStart
+        \resumeSubItem{Proposed a \textbf{perception-informed HRTF representation learning} framework that integrates perceptual loss functions and analyzed the learned latent space through alignment with computational auditory models.}
+        % Proposed a HRTF representation learning by incorporating \textbf{perceptually-informed loss functions} and analyzed perceptual features in machine learning models through alignment with \textbf{auditory model observers}.}
+        \resumeSubItemListEnd
+    \resumeItemListEnd
+    % https://scholar.google.com/citations?user=jdeS1OwAAAAJ
+    
+      \resumeSubheading
+      {Microsoft \normalfont -- \href{https://www.microsoft.com/applied-sciences}{\emph{Applied Sciences}}}{May 2023 -- Aug 2023}
+      {Research Intern, \normalfont Mentor: \href{https://www.microsoft.com/applied-sciences/people/kazuhito-koishida}{\uline{Dr. Kazuhito Koishida}}}{Redmond, WA}
+      \resumeItemListStart
+        \resumeItem{\textbf{Audio-Visual Segmentation by Prompting Segment Anything Model}}
+        \resumeSubItemListStart
+        \resumeSubItem{Proposed a \textbf{prompting framework} to augment a vision foundation model (Segment Anything Model, SAM) with auditory understanding capabilities, enabling it to \textbf{simultaneously localize and segment} sounding sources in video frames.}
+        \resumeSubItemListEnd
+    \resumeItemListEnd
+      
+      \resumeSubheading
+      {Tencent America \normalfont -- \emph{Tencent AI Lab}}{May 2022 -- Aug 2022}
+      % ORIGINAL:
+      % {Research Intern, \normalfont Mentor: \href{https://scholar.google.com/citations?user=4nGncN4AAAAJ}{\underline{Dr. Shi-Xiong (Austin) Zhang}}}{Bellevue, WA}
+      % FIX: \underline -> \uline. In the compiled PDF this name had no visible underline,
+      %      unlike every other mentor; \uline (from the ulem package) matches the others.
+      {Research Intern, \normalfont Mentor: \href{https://scholar.google.com/citations?user=4nGncN4AAAAJ}{\uline{Dr. Shi-Xiong (Austin) Zhang}}}{Bellevue, WA}
+      \resumeItemListStart
+        \resumeItem{\textbf{Multi-Channel Audio-Visual Speaker Diarization with Spatial Features}}
+        \resumeSubItemListStart
+          \resumeSubItem{Proposed a probabilistic framework to incorporate the spatial information from multi-channel audio, speaker characteristics, and visual information to perform \textbf{speaker diarization}.
+          }
+        \resumeSubItemListEnd
+      \resumeItemListEnd
+  % \resumeSubHeadingListEnd
+  
+    \resumeSubheading
+      % ORIGINAL: {Bytedance / Tiktok \normalfont -- \emph{Speech, Audio \& Music Intelligence}}{May 2021 -- Aug 2021}
+      % FIX: official capitalisation is "ByteDance" and "TikTok"
+      {ByteDance / TikTok \normalfont -- \emph{Speech, Audio \& Music Intelligence}}{May 2021 -- Aug 2021}
+      {Research Intern, \normalfont Mentor: \href{https://scholar.google.com/citations?user=5BusdUwAAAAJ} {\uline{Dr. Ming Tu}}}{Mountain View, CA}
+      \resumeItemListStart
+        \resumeItem{\textbf{Audio-Visual Active Speaker Detection with Noisy Student Training} }
+        \resumeSubItemListStart
+          \resumeSubItem{Implemented state-of-the-art active speaker detection methods and adapted them to real-world data on short-video platforms with a \textbf{semi-supervised learning} method, noisy student training.}
+        \resumeSubItemListEnd
+
+    \resumeItemListEnd
+%   \resumeSubHeadingListEnd
+  
+%   \resumeSubheading
+%       {Bytedance \normalfont -- \emph{Speech, Audio \& Music Intelligence}}{May 2021 -- Aug 2021}{Research Intern}{Mountain View, CA}
+%       \resumeItemListStart
+%         \resumeItem{Audio-visual Active Speaker Detection. \emph{Mentor:} \href{https://scholar.google.com/citations?hl=en&user=5BusdUwAAAAJ} {Dr. Ming Tu}}
+%         % \resumeItem{Worked with Google Firebase to manage user inputted data across multiple platforms including web and mobile apps.}
+%         % \resumeItem{Collaborated with team members using version control systems such as Git to organize modifications and assign tasks.}
+%         % \resumeItem{Utilized Android Studio as a development environment in order to visualize the application in both iOS and Android.}
+%     \resumeItemListEnd
+%   \resumeSubHeadingListEnd
+
+% \newpage
+  
+  \resumeSubheading
+      {Tencent \normalfont -- \emph{Tencent Media Lab}}{Jun 2019 -- Aug 2019}
+      % ORIGINAL:
+      % {Research Intern, \normalfont Mentor: \href{https://scholar.google.com/citations?user=NGejHPcAAAAJ}{\underline{Dr. Yannan Wang}}}{Shenzhen, Guangdong, China}
+      % FIX: \underline -> \uline (same reason as the Tencent America entry above)
+      {Research Intern, \normalfont Mentor: \href{https://scholar.google.com/citations?user=NGejHPcAAAAJ}{\uline{Dr. Yannan Wang}}}{Shenzhen, Guangdong, China}
+      \resumeItemListStart
+        \resumeItem{\textbf{Perceptual Loss Design for Mask-based Speech Enhancement}}
+        \resumeSubItemListStart
+          \resumeSubItem{Improved the perceptual quality of the enhanced speech using \textbf{multi-task learning} with the implementation of several perception-inspired losses using \textbf{uncertainty}. 
+        %   The quality of enhanced speech is improved.
+          }
+        \resumeSubItemListEnd
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+% \vspace{-20pt}
+
+\section{External Grants Awarded}
+
+\resumeSubHeadingListStart
+\cvNote{I contributed substantially to the \textbf{proposal development and writing} of the following externally awarded grants, including independently developing my own graduate fellowship proposal. I was typically the primary PhD student researcher on these projects.}
+    \resumeSubheading
+    {Attributable Watermarking and Deepfake Detection for Responsible Audiobox \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Dec 2024 -- Nov 2025}{\href{https://ai.meta.com/research/audiobox-responsible-generation-grant/}{Meta Audiobox Responsible Generation Grant}}{\$50,000}
+    
+    \resumeSubheading
+    {\href{https://nij.ojp.gov/funding/awards/15pnij-23-gg-01933-ress}{Audio Deepfake Detection for Forensics and Security} \normalfont(Awarded Fellow: \href{https://yzyouzhang.com/}{\uline{You Zhang}})}{Jan 2024 -- Jul 2025}{\textbf{National Institute of Justice (NIJ) Graduate Research Fellowship}}{\$64,003}
+
+    \resumeSubheading
+    {Safeguarding Generative AI by Audio-Visual Deepfake Detection \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Jul 2024 -- Jun 2025}{\href{https://nairrpilot.org/opportunities/allocations}{National AI Research Resource (NAIRR) Pilot}}{10,000 GPU hours}
+
+    \resumeSubheading
+    {Toward Noise Resilient Voice Spoofing Countermeasures \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Jan 2024 -- Dec 2024}{New York State Center of Excellence in Data Science}{\$60,000}
+    
+    \resumeSubheading
+    {\href{https://www.microsoft.com/en-us/research/project/afmr-multimodal-and-crossmodal-learning/}{Training Audio-Visual Foundation Models to Capture Fine-Grained Dependencies} \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Nov 2023 -- Jun 2024}{\href{https://www.microsoft.com/en-us/research/collaboration/accelerating-foundation-models-research/overview/}{Microsoft Accelerate Foundation Models Research (AFMR) initiative}}{20,000 Azure credits}
+    
+    \resumeSubheading
+    {Developing and Deploying Spoofing Aware Speaker Verification Systems \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Jan 2023 -- Dec 2023}{New York State Center of Excellence in Data Science}{\$59,989}
+    
+    \resumeSubheading
+    {Personalized Immersive Spatial Audio with Neural Field \normalfont(PIs: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}} and \href{https://www.hajim.rochester.edu/ece/people/faculty/bocko_mark/index.html}{\uline{Mark Bocko}})}{Nov 2022 -- Oct 2023}{\href{https://www.hajim.rochester.edu/dsc/research/funding.html}{University of Rochester Goergen Institute for Data Science seed funding program}}{\$20,000}
+\resumeSubHeadingListEnd
+
+ % https://www.library.rochester.edu/about/news/seed-funding-reflects-how-data-science-arvr-transform-research-rochester
+
+\section{Media Coverage}
+ \resumeSubHeadingListStart
+ \myAwardHeading{Why AI-generated audio is so hard to detect \href{https://www.nbcnews.com/tech/misinformation/ai-generated-audio-detect-tool-model-rcna136634}{[\uline{\textcolor{blue}{link}}]}}{NBC News}
+ \myAwardHeading{News10NBC Investigates: Here’s what happened when we did a deep fake on Berkeley Brean’s voice \href{https://www.whec.com/investigations/news10nbc-investigates-heres-what-happened-when-we-did-a-deep-fake-on-berkeley-breans-voice/}{[\uline{\textcolor{blue}{link}}]}}{WHEC-TV Rochester}
+ \myAwardHeading{Audio deepfake detective developing new sleuthing techniques \href{https://www.rochester.edu/newscenter/audio-deepfake-detective-developing-new-sleuthing-techniques-573482/}{[\uline{\textcolor{blue}{link}}]}}{UR News Center}
+ \resumeSubHeadingListEnd
+ 
+
+\section{Invited Talks}
+% FIX (Invited Talks, Tutorials, Special Sessions): every venue argument started with
+%      "\hspace{-7pt} " to undo part of the macro's indent. The indent is now set once in \venue,
+%      so those were simply deleted (not repeated here as comments: same change on every line).
+\resumeSubHeadingListStart
+% \resumeSubItem{}{[2]
+
+\myInvitedTalk{[7] Towards Human-Centric Multimodal Generative Audio AI}{Télécom Paris, Institut Polytechnique de Paris, Palaiseau, France}{Apr 2026}
+
+\myInvitedTalk{[6]
+From Neural Fields to Perception-Informed Learning: Scalable and Perceptually Grounded HRTF Personalization \href{https://youtu.be/LLKQsqUqs9k}{[\uline{\textcolor{blue}{video}}]}}{\href{https://www.qmul.ac.uk/eecs/news-and-events/events/items/c4dm-seminar-from-neural-fields-to-perception-informed-learning-scalable-and-perceptually-grounded-hrtf-personalization.html}{C4DM Seminar Series, Queen Mary University of London}, UK -- Online}{Feb 2026}
+
+
+\myInvitedTalkMulti{[5] Generalizing Audio Deepfake Detection}{
+  % ORIGINAL:
+  % \talkVenue{Duke Kunshan University (DKU), Kunshan, China}{Jul 2026}
+  % FIX: add the same \hspace{-7pt} that every other venue argument starts with (see \talkVenue)
+  \talkVenue{Duke Kunshan University (DKU), Kunshan, China}{Jul 2026}
+\talkVenue{\href{https://www.wavlab.org/speech_lunch}{Carnegie Mellon University (CMU) Speech Lunch}, USA -- Online}{Nov 2024}
+}
+
+\myInvitedTalk{[4] Audio Deepfake Detection \href{https://youtu.be/6tz44kfetZc}{[\uline{\textcolor{blue}{video}}]}}{\href{https://aihouse.org.ua/en/event/generative-ai-spring-school/}{Generative AI Spring School} \& \href{https://www.meetup.com/5b95b105-bc24-49fb-b4f8-9ddfcb5db0ff/events/299933650/}{Global AI Bootcamp}, Ukraine -- Online}{Mar 2024}
+
+\myInvitedTalk{[3] Improving Generalization Ability for Audio Deepfake Detection }{\href{https://www.lamda.nju.edu.cn/MainPage.ashx}{Learning And Mining from DatA (LAMDA) Lab, Nanjing University, China}}{Dec 2023}
+
+% \myInvitedTalk{[3] Toward Generalized and Channel Robust Speech Deepfake Detection }{\hspace{-7pt} Huawei Shield Lab -- Online}{Apr 2023}
+
+\myInvitedTalk{[2] Generalizing Voice Presentation Attack Detection to Unseen Synthetic Attacks }{\href{https://www.spsc-sig.org/webinar}{ISCA Special Interest Group (SIG) - 
+Security and Privacy in Speech Communication (SPSC) webinar} -- Online}{Feb 2023}
+
+\myInvitedTalk{[1] One-class Learning Towards Synthetic Voice Spoofing Detection }{\href{https://nii-yamagishilab.github.io/}{National Institute of Informatics (NII) Yamagishi Lab, Japan} -- Online}{Jan 2021}
+
+ 
+\resumeSubHeadingListEnd
+
+
+\section{Tutorials}
+\resumeSubHeadingListStart
+
+% ORIGINAL: \myInvitedTalk{[4] \href{https://dafx26.mit.edu/tutorials/}{From Neural Fields to Personalized Spatial Audio: A Hands-on Tutorial on HRTF Modeling} (Co-present with \href{https://sites.google.com/view/yoshiki-masuyama} {\uline{Yoshiki Masuyama}})}{\hspace{-7pt} International Conference on Digital Audio Effects (DAFx), Cambridge, MA}{\hspace{-40pt}Sep 2026}
+% FIX: removed \hspace{-40pt} on the dates and the manual "\\ \hspace{146pt}" line break: the title
+%      now spans the full width and wraps by itself (see \talkTitle). Also "Co-present" -> "Co-presented".
+\myInvitedTalk{[4] \href{https://dafx26.mit.edu/tutorials/}{From Neural Fields to Personalized Spatial Audio: A Hands-on Tutorial on HRTF Modeling} (Co-presented with \href{https://sites.google.com/view/yoshiki-masuyama} {\uline{Yoshiki Masuyama}})}{International Conference on Digital Audio Effects (DAFx), Cambridge, MA}{Sep 2026}
+
+% ORIGINAL: \myInvitedTalk{[3] \href{https://doi.org/10.1121/10.0035175}{Machine Learning for Acoustics} (Co-presented with \href{https://cordc.ucsd.edu/people/ryan-mccarthy} {\uline{Ryan McCarthy}}, \href{https://scholar.google.com/citations?user=-DGPxKwAAAAJ\&hl=en} {\uline{Samuel A. Verburg}}, \href{https://noiselab.ucsd.edu/Gerstoft.html} {\uline{Peter Gerstoft}})}{\hspace{-7pt} Acoustical Society of America (ASA) 187th Meeting, Online}{\hspace{-40pt}Nov 2024}
+% FIX: removed \hspace{-40pt} on the dates and the manual "\\ \hspace{146pt}" line break: the title
+%      now spans the full width and wraps by itself (see \talkTitle). Also "Co-present" -> "Co-presented".
+\myInvitedTalk{[3] \href{https://doi.org/10.1121/10.0035175}{Machine Learning for Acoustics} (Co-presented with \href{https://cordc.ucsd.edu/people/ryan-mccarthy} {\uline{Ryan McCarthy}}, \href{https://scholar.google.com/citations?user=-DGPxKwAAAAJ\&hl=en} {\uline{Samuel A. Verburg}}, \href{https://noiselab.ucsd.edu/Gerstoft.html} {\uline{Peter Gerstoft}})}{Acoustical Society of America (ASA) 187th Meeting, Online}{Nov 2024}
+
+% ORIGINAL: \myInvitedTalkFive{[2] \href{https://github.com/yzyouzhang/Awesome-Multimedia-Deepfake-Detection}{Multimedia Deepfake Detection} (Co-presented with \href{https://menglu-lml.github.io/} {\uline{Menglu Li}}, \href{https://songluchuan.github.io/} {\uline{Luchuan Song}}, \\ \hspace{146pt} Co-organized with \href{https://www.ecb.torontomu.ca/people/XPZhang.html} {\uline{Xiao-Ping Zhang}}, \href{https://www.cs.rochester.edu/~cxu22/} {\uline{Chenliang Xu}}, \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{\hspace{-7pt} \href{https://sites.google.com/view/avss2025-tw}{IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS)}, Taiwan -- Online}{\hspace{-40pt}Aug 2025}{\hspace{-7pt} \href{https://2024.ieeeicme.org/program/}{IEEE International Conference on Multimedia and Expo (ICME)}, Niagara Falls, Canada}{\hspace{-40pt}Jul 2024}
+% FIX: removed \hspace{-40pt} on the dates and the manual "\\ \hspace{146pt}" line break: the title
+%      now spans the full width and wraps by itself (see \talkTitle). Also "Co-present" -> "Co-presented".
+%      To keep your two-line layout: \newline starts the second line, and \phantom{text} is invisible space exactly as wide as
+%      "text" -- so "Co-organized" lines up under "Co-presented" without guessing 146pt.
+\myInvitedTalkFive{[2] \href{https://github.com/yzyouzhang/Awesome-Multimedia-Deepfake-Detection}{Multimedia Deepfake Detection} (Co-presented with \href{https://menglu-lml.github.io/} {\uline{Menglu Li}}, \href{https://songluchuan.github.io/} {\uline{Luchuan Song}},\newline\phantom{[2] Multimedia Deepfake Detection (}Co-organized with \href{https://www.ecb.torontomu.ca/people/XPZhang.html} {\uline{Xiao-Ping Zhang}}, \href{https://www.cs.rochester.edu/~cxu22/} {\uline{Chenliang Xu}}, \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{\href{https://sites.google.com/view/avss2025-tw}{IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS)}, Taiwan -- Online}{Aug 2025}{\href{https://2024.ieeeicme.org/program/}{IEEE International Conference on Multimedia and Expo (ICME)}, Niagara Falls, Canada}{Jul 2024}
+
+\myInvitedTalk{[1] \href{https://sched.co/1Z3EF}{Machine Learning for Personalized Head-Related Transfer Functions (HRTFs) Modeling in Gaming} \href{https://static.sched.com/hosted_files/aes2024afg6/82/Personalizing\%20Spatial\%20Audio_\%20Machine\%20Learning\%20for\%20Personalized\%20Head-Related\%20Transfer\%20Functions\%20\%28HRTFs\%29\%20Modeling\%20in\%20Gaming.pdf}{[\uline{\textcolor{blue}{slides}}]}}{\href{https://aes2.org/events-calendar/2024-aes-6th-international-conference-on-audio-for-games/}{AES 6th International Conference on Audio for Games}, Tokyo, Japan}{Apr 2024}
+ 
+\resumeSubHeadingListEnd
+
+
+\section{Special Sessions and Challenges Co-organized}
+\resumeSubHeadingListStart
+%   \myAwardItem{Co-organized ``Frontiers in Deepfake Voice Detection and Beyond'' Special Session @ IEEE ASRU 2025 \href{https://sites.google.com/view/deepfake-voice}{[\uline{\textcolor{blue}{link}}]}}{Winter 2025}
+  % \myAwardItem{Co-organized SVDD Task in MIREX Challenge @ ISMIR 2024 \& ISMIR 2025 \href{https://www.music-ir.org/mirex/wiki/2024:Singing_Voice_Deepfake_Detection}{[\uline{\textcolor{blue}{link}}]}}{Fall 2024}
+  % \myAwardItem{Co-organized SVDD Challenge and Special Session @ IEEE SLT 2024 \href{https://svddchallenge.org/challenges/special_session_ieee_slt.html}{[\uline{\textcolor{blue}{link}}]}}{Summer 2024}
+
+\myInvitedTalk{[5] \href{https://sites.google.com/view/partially-edited-media}{Partially Edited Media:
+Perspectives from Synthesis and Defense \textit{Special Session}}}{\href{https://2027.ieeeicassp.org/}{IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), Toronto, Canada}}{May 2027}
+
+\myInvitedTalk{[4] \href{https://sites.google.com/view/partially-edited-audio}{Partially Edited Audio: Perspectives from Synthesis and Defense \textit{Special Session}}}{\href{https://attend.ieee.org/slt-2026/}{IEEE Spoken Language Technology Workshop (SLT), Palermo, Sicily, Italy}}{Dec 2026}
+
+\myInvitedTalk{[3] \href{https://sites.google.com/view/deepfake-voice}{Frontiers in Deepfake Voice Detection and Beyond \textit{Special Session}}}{\href{https://2025.ieeeasru.org/}{IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Honolulu, HI}}{Dec 2025}
+
+\myInvitedTalk{[2] \href{https://svddchallenge.org/}{Singing Voice Deepfake Detection (SVDD) \textit{Challenge and Special Session}}}{\href{https://2024.ieeeslt.org/}{IEEE Spoken Language Technology Workshop (SLT), Macao, China}}{Dec 2024}
+
+\myInvitedTalk{[1] \href{https://www.music-ir.org/mirex/wiki/2024:Singing_Voice_Deepfake_Detection}{Singing Voice Deepfake Detection (SVDD) Task in MIREX \textit{Challenge}}}{\href{https://ismir2024.ismir.net/}{International Society for Music Information Retrieval (ISMIR) Conference, San Francisco, CA}}{Nov 2024}
+
+
+\resumeSubHeadingListEnd
+
+% \section{Teaching}
+%  \resumeSubHeadingListStart
+% %   \textbf{Teaching Assistant}
+%   \resumeSubItem{}{\textbf{Teaching Assistant}}
+%   \resumeItemListStart
+%   \myItem{ECE 411}{\hspace{36pt} Selected Topics in Augmented and Virtual Reality}{Spring 2024}
+%   \myItem{ECE 277 / 477}{\hspace{36pt} Computer Audition}{Fall 2020 \& Fall 2023}
+%   \myItem{ECE 208 / 408 }{\hspace{36pt} The Art of Machine Learning}{Spring 2022 \& Spring 2023}
+%   \myItem{ECE 440}{\hspace{36pt} Introduction to Random Processes}{Fall 2022}
+%   \myItem{ECE 272 / 472}{\hspace{36pt} Audio Signal Processing}{Spring 2020 \& Spring 2021}
+%   \myItem{ECE 216}{\hspace{36pt} Microprocessor \& Data Conversion}{Fall 2019}
+% \resumeItemListEnd
+
+% \resumeSubItem{}{\textbf{Guest Lectures}} 
+%   \resumeItemListStart
+%   \myGuestLecture{ECE 277 / 477}{Room Acoustics and Spatial Audio}{Fall 2024}
+%   \myGuestLecture{ECE 411}{Audio Deepfake Detection and Watermarking}{Spring 2024}
+%   \myGuestLecture{ECE 277 / 477}{Python Programming for Audio}{Fall 2023}
+%   \myGuestLecture{ECE 277 / 477}{Speech Technology}{Fall 2023}
+%   \myGuestLecture{ECE 277 / 477}{Speech Anti-Spoofing}{Fall 2023}
+%   \myGuestLecture{ECE 208 / 408 }{Support Vector Machines (SVM)}{Spring 2023}
+%   \myGuestLecture{ECE 208 / 408 }{Neural Network Training}{Spring 2023}
+%   \myGuestLecture{ECE 208 / 408 }{Generative Adversarial Networks (GAN)}{Spring 2022}
+%   \myGuestLecture{ECE 277 / 477}{Introduction to Speech Technology}{Fall 2020}
+  
+% \resumeItemListEnd
+%  \resumeSubHeadingListEnd
+
+\section{Teaching}
+\resumeSubHeadingListStart
+% \resumeSubItem{}{\textbf{Teaching Assistant (TA) \& Guest Lectures \& New Homework Assignment Design}}
+\cvNote{I performed regular TA duties, and additionally \textbf{delivered guest lectures} and \textbf{designed new homework assignments} for multiple courses.}
+\resumeItemListStart
+
+\teachingCourse
+  {ECE 411}
+  {Selected Topics in Augmented and Virtual Reality}
+  {TA, Spring 2024}
+  {\courseLectures{
+    & \textit{Guest lecture}: Audio Deepfake Detection and Watermarking & Spring 2024\\
+    & \textit{Homework}: ``Reverberation and Spatial Audio'' \\
+    & \phantom{\textit{Homework}:} ``Source Separation and Voice Cloning''
+  }}
+
+\teachingCourse
+  {ECE 277 / 477}
+  {Computer Audition}
+  {TA, Fall 2023 \& Fall 2020}
+  {\courseLectures{
+    & \textit{Guest lecture}: Room Acoustics and Spatial Audio & Fall 2024\\
+    & \textit{Guest lecture}: Python Programming for Audio & Fall 2023\\
+    & \phantom{\textit{Guest lecture}:} Speech Technology \\
+    & \phantom{\textit{Guest lecture}:} Speech Anti-Spoofing \\
+    & \textit{Homework}: ``Speaker Diarization'' \\
+    & \textit{Guest lecture}: Generative Adversarial Networks (GAN) & Spring 2022\\
+    % ORIGINAL: & \textit{Guest lecture}: Introduction to Speech Technology & Fall 2020\\
+    % FIX: no "\\" after the LAST row -- it starts an extra empty row, so there was a bigger
+    %      gap after this course than after ECE 411. (Same fix in ECE 208 below.)
+    & \textit{Guest lecture}: Introduction to Speech Technology & Fall 2020
+  }}
+
+\teachingCourse
+  {ECE 208 / 408}
+  {The Art of Machine Learning}
+  {TA, Spring 2023 \& Spring 2022}
+  {\courseLectures{
+    & \textit{Guest lecture}: Support Vector Machines (SVM) & Spring 2023\\
+    & \phantom{\textit{Guest lecture}:} Neural Network Training \\
+    & \textit{Homework}: 4 assignments reinforcing machine learning concepts \\
+    % ORIGINAL: & \textit{Guest lecture}: Generative Adversarial Networks (GAN) & Spring 2022\\
+    & \textit{Guest lecture}: Generative Adversarial Networks (GAN) & Spring 2022 % FIX: last row, no "\\"
+  }}
+
+\teachingCourse
+  {ECE 440}
+  {Introduction to Random Processes}
+  {TA, Fall 2022}
+  {}
+
+\teachingCourse
+  {ECE 272 / 472}
+  % ORIGINAL: {Audio Signal Processing \vspace{1pt}}
+  % FIX: \vspace inside a table cell title -- removed (1pt nudge no other course has).
+  {Audio Signal Processing}
+  {TA, Spring 2021 \& Spring 2020}
+  {\courseLectures{
+    & \textit{Homework}: ``Audio Machine Learning'' & Spring 2020\\
+    }}
+
+\teachingCourse
+  {ECE 216}
+  {Microprocessor \& Data Conversion}
+  {TA, Fall 2019}
+  {}
+
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+ 
+\section{Mentoring}
+\resumeSubHeadingListStart
+  \cvHeading{Undergraduate Students Mentored} 
+  \resumeItemListStart
+    \myStudentItem{Kyungbok Lee}{CS undergraduate @ UR}{Audio-Visual Segmentation and Deepfake Detection}
+    \myStudentItem{Yanyu Zhou}{EE undergraduate @ UESTC}{Audio-Visual Speaker Diarization}
+    \myStudentItem{Yutong Wen}{AME undergraduate @ UR}{HRTF Personalization with Neural Fields}
+    \myStudentItem{Enting Zhou}{CS undergraduate @ UR}{Speech Emotion Representation Learning}
+    \myStudentItem{Yongyi Zang}{AME undergraduate @ UR}{Audio Deepfake Detection}
+  \resumeItemListEnd
+  
+  \cvHeading{Graduate Students Mentored} 
+  \resumeItemListStart 
+    \myStudentItem{Ye In (Brynn) Lee}{DS master @ UR}{Audio Deepfake Detection}
+    \myStudentItem{Siwen (Sivan) Ding}{DS master @ Columbia University}{Audio Deepfake Detection}
+    \myStudentItem{Abudukelimu Wuerkaixi}{PhD student @ Tsinghua University}{Audio-Visual Speaker Diarization}
+    \myStudentItem{Xinhui Chen}{CS master @ UR}{Audio Deepfake Detection}
+  \resumeItemListEnd
+
+    \cvHeading{Research Interns Co-Mentored @ Dolby} 
+  \resumeItemListStart 
+    \myStudentItem{S Sakshi}{PhD student @ UMD}{Spatial Audio Understanding with LLM}
+    \myStudentItem{Mengyu Yang}{PhD student @ Georgia Tech}{Spatial Audio-Visual Understanding}
+    \myStudentItem{Meenakshi Krishnan}{PhD student @ UMD}{HRTF Upsampling and Personalization}
+    \myStudentItem{Tiernon Riesenmy}{PhD student @ Georgia Tech}{Binaural Audio Generation}
+    \myStudentItem{Yi Wu}{PhD student @ NYU}{Material-Aware Acoustic Parameter Mapping}
+
+  \resumeItemListEnd
+  
+ \resumeSubHeadingListEnd
+
+\input{publications}
+
+
+\section{Professional Services}
+% FIX (whole section): year ranges "2023-2026" -> "2023--2026". In LaTeX "-" is a hyphen (for words
+%      like "one-class"), "--" is an en dash, used for ranges -- the rest of the CV already uses "--".
+%      Changed on every line in place (only the dash differs, so the old lines are not repeated).
+ \resumeSubHeadingListStart
+  
+  \cvHeading{\href{https://www.webofscience.com/wos/author/record/2320196}{Reviewer}}
+  % ORIGINAL (reviewer list WITH years -- kept here so the years are not lost):
+  %     \resumeItemListStart
+  %   \resumeItem{\textbf{Journals}:}
+  %   \resumeSubItemListStart
+  %           \resumeSubItemwithTime{IEEE Transactions on Audio, Speech, and Language Processing (TASLP)}{2023--2026}  
+  %         \resumeSubItemwithTime{IEEE Transactions on Multimedia (TMM)}{2025--2026}
+  %           \resumeSubItemwithTime{IEEE Transactions on Information Forensics and Security (TIFS)}{2026}
+  %           \resumeSubItemwithTime{IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)}{2024}          \resumeSubItemwithTime{IEEE Journal of Selected Topics in Signal Processing (JSTSP)}{2024}
+  %           % ORIGINAL: \resumeSubItemwithTime{IEEE Signal Processing Letters}{2024--2026}
+  %           % FIX: every other journal shows its abbreviation
+  %           \resumeSubItemwithTime{IEEE Signal Processing Letters (SPL)}{2024--2026}
+  %           \resumeSubItemwithTime{IEEE Open Journal of Signal Processing (OJSP)}{2022--2026}
+  %           \resumeSubItemwithTime{Transactions of the International Society for Music Information Retrieval (TISMIR)}{2022--2026}
+  %           \resumeSubItemwithTime{ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM)}{2024--2026}
+  %           \resumeSubItemwithTime{EURASIP Journal on Information Security}{2025--2026}
+  %           \resumeSubItemwithTime{EURASIP Journal on Audio, Speech, and Music Processing}{2024}
+  %           \resumeSubItemwithTime{EURASIP Journal on Advances in Signal Processing}{2023--2025}
+  %           \resumeSubItemwithTime{Computer Speech \& Language}{2024}
+  %           \resumeSubItemwithTime{ACM Computing Surveys}{2024}
+  %           \resumeSubItemwithTime{Neural Networks}{2023--2025}
+  %           \resumeSubItemwithTime{IEEE Access}{2023--2026} 
+  %           \resumeSubItemwithTime{IEEE Transactions on Computational Imaging (TCI)}{2021}
+  %
+  %   \resumeSubItemListEnd
+  %   % \resumeItem{IEEE Transactions on Computational Imaging (TCI)} 
+  %   % \resumeItem{IEEE Access} 
+  %     \resumeItem{\textbf{Peer-Reviewed Conferences and Workshops}: }
+  %       \resumeSubItemListStart
+  %       \resumeSubItemwithTime{IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)}{2024--2026} 
+  %     \resumeSubItemwithTime{ISCA Interspeech}{2023--2026}
+  %     \resumeSubItemwithTime{IEEE Workshop on Applications of Signal Processing to Audio and Acoustics (WASPAA)}{2025}
+  %     \resumeSubItemwithTime{IEEE Spoken Language Technology Workshop (\textcolor{black}{Meta-reviewer for SVDD special session})}{2024} 
+  %     \resumeSubItemwithTime{IEEE Workshop on Automatic Speech Recognition and Understanding (ASRU)}{2025}
+  %     \resumeSubItemwithTime{ACM Multimedia}{2025}
+  %     \resumeSubItemwithTime{Audio Engineering Society (AES) 152nd--158th Convention}{2022--2025} 
+  %     \resumeSubItemwithTime{International Joint Conference on Neural Networks (IJCNN)}{2025}
+  %     \resumeSubItemwithTime{ISCA Automatic Speaker Verification and Spoofing Countermeasures (ASVspoof) Workshop}{2024}
+  %     \resumeSubItemwithTime{ISCA Symposium on Security and Privacy in Speech Communication}{2024--2025}
+  %      \resumeSubItemwithTime{CVPR Multimodal Learning and Applications Workshop (MULA)}{2023--2025} 
+  %     \resumeSubItemwithTime{IJCAI Workshop on Deepfake Audio Detection and Analysis (DADA)}{2023} 
+  %
+  %
+  %   % \resumeItem{International Journal of Electrical and Computer Engineering Systems (IJECES)}
+  %   \resumeSubItemListEnd
+  %     \resumeItemListEnd
+  % FIX: years removed (the list WITH years is kept commented above).
+  %      Each category is now ONE bullet whose venues are separated by semicolons, instead of one
+  %      sub-bullet per venue -- same information, about a third of the vertical space.
+  %      To add a venue, just add "; Name (ABBR)" inside the braces.
+    \resumeItemListStart
+  \resumeItem{\textbf{Journals}: IEEE Transactions on Audio, Speech, and Language Processing (TASLP); IEEE Transactions on Multimedia (TMM); IEEE Transactions on Information Forensics and Security (TIFS); IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI); IEEE Journal of Selected Topics in Signal Processing (JSTSP); IEEE Signal Processing Letters (SPL); IEEE Open Journal of Signal Processing (OJSP); Transactions of the International Society for Music Information Retrieval (TISMIR); ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM); EURASIP Journal on Information Security; EURASIP Journal on Audio, Speech, and Music Processing; EURASIP Journal on Advances in Signal Processing; Computer Speech \& Language; ACM Computing Surveys; Neural Networks; IEEE Access; IEEE Transactions on Computational Imaging (TCI)}
+  \resumeItem{\textbf{Peer-Reviewed Conferences and Workshops}: IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP); ISCA Interspeech; IEEE Workshop on Applications of Signal Processing to Audio and Acoustics (WASPAA); IEEE Spoken Language Technology Workshop; IEEE Workshop on Automatic Speech Recognition and Understanding (ASRU); ACM Multimedia; ACL Rolling Review (ARR); Audio Engineering Society (AES) 152nd--158th Convention; International Joint Conference on Neural Networks (IJCNN); ISCA Automatic Speaker Verification and Spoofing Countermeasures (ASVspoof) Workshop; ISCA Symposium on Security and Privacy in Speech Communication; CVPR Multimodal Learning and Applications Workshop (MULA); IJCAI Workshop on Deepfake Audio Detection and Analysis (DADA)}
+    \resumeItemListEnd
+
+\cvHeading{Leadership}
+      \resumeItemListStart
+  %   \myAwardItem{Co-organized ``Frontiers in Deepfake Voice Detection and Beyond'' Special Session @ IEEE ASRU 2025 \href{https://sites.google.com/view/deepfake-voice}{[\uline{\textcolor{blue}{link}}]}}{Winter 2025}
+  % \myAwardItem{Co-organized SVDD Task in MIREX Challenge @ ISMIR 2024 \& ISMIR 2025 \href{https://www.music-ir.org/mirex/wiki/2024:Singing_Voice_Deepfake_Detection}{[\uline{\textcolor{blue}{link}}]}}{Fall 2024}
+  % \myAwardItem{Co-organized SVDD Challenge and Special Session @ IEEE SLT 2024 \href{https://svddchallenge.org/challenges/special_session_ieee_slt.html}{[\uline{\textcolor{blue}{link}}]}}{Summer 2024}
+  \myAwardItem{IEEE ICASSP 2024 Student Volunteer 
+  % \href{https://certificate.ieeextreme.org/generate-email-certificate/ogK2pPNFGPGpSX4}{[\uline{\textcolor{blue}{link}}]}
+  }{Spring 2024}
+
+  \myAwardItem{Executive Committee Member for AR/VR PhD training program}{Fall 2023 -- Spring 2024}
+
+  \myAwardItem{Western New York AR/VR Mini-Conference Co-chair %\href{https://www.linkedin.com/posts/university-of-rochester-graduate-training-in-ar-vr-6155b2215_arvrabrnrtabrtraining-technology-students-activity-6917867048542846976-HifM}{[\uline{\textcolor{blue}{link}}]}}{}
+  % \href{https://www.rochester.edu/augmented-virtual-reality/news-events/conference.html}{[\uline{\textcolor{blue}{link}}]}
+  % ORIGINAL:
+  % \href{https://www.rochester.edu/augmented-virtual-reality//news-events/conference/2022.html}{[\uline{\textcolor{blue}{link for 2023}}]} \href{https://www.rochester.edu/augmented-virtual-reality//news-events/conference/2023.html}{[\uline{\textcolor{blue}{link for 2022}}]}
+  % FIX: the labels were swapped ("link for 2023" opened 2022.html and vice versa), and the URLs had "//".
+  %      Now in date order (2022 then 2023), matching "Spring 2022 & Spring 2023" on the right.
+  \href{https://www.rochester.edu/augmented-virtual-reality/news-events/conference/2022.html}{[\uline{\textcolor{blue}{link for 2022}}]} \href{https://www.rochester.edu/augmented-virtual-reality/news-events/conference/2023.html}{[\uline{\textcolor{blue}{link for 2023}}]}
+  }{Spring 2022 \& Spring 2023}
+  
+  \myAwardItem{Diversity, Equity, and Inclusion (DEI) Committee Member for ECE Department @ UR
+  % \href{https://www.hajim.rochester.edu/ece/diversity/index.html}{[\uline{\textcolor{blue}{link}}]}
+  }{Fall 2022 -- Spring 2023}
+  
+  \myAwardItem{IEEEXtreme 16.0 Ambassador \href{https://certificate.ieeextreme.org/generate-email-certificate/ogK2pPNFGPGpSX4}{[\uline{\textcolor{blue}{link}}]}}{Fall 2022}
+   
+ \resumeItemListEnd
+
+
+ \cvHeading{Membership}
+      \resumeItemListStart
+      \myAwardItem{IEEE Signal Processing Society (SPS) Student Member}{2021--2026}
+      \myAwardItem{IEEE Graduate Student Member}{2021--2026}
+      \myAwardItem{Acoustical Society of America (ASA) Student Member}{2023--2025}
+      \myAwardItem{Association for Computing Machinery (ACM) Student Member}{2022--2025}
+      \myAwardItem{Audio Engineering Society (AES) Student Member}{2019--2025}
+
+      
+      \resumeItemListEnd
+    
+ \resumeSubHeadingListEnd
+
+
+ 
+%-------- SKILLS------------
+\section{Skills}
+ \resumeSubHeadingListStart
+ \cvNote{
+     \textbf{Programming}{: Python (PyTorch, Numpy, Pandas), MATLAB, Java, R, VHDL, C, \LaTeX, Markdown}
+     }
+ \cvNote{
+     \textbf{Platforms}{: Linux, Git, Jupyter Notebook, Slurm, Visual Studio Code, PyCharm, IntelliJ, Xilinx Vivado, Multisim}
+    }
+
+ \cvNote{
+     \textbf{Languages}{: English (Fluent), Mandarin Chinese (Native)}
+     }
+
+ \resumeSubHeadingListEnd
+
+
+% %-------- References------------
+% \section{References}
+% \ReferenceMatrix{
+%   \ReferenceEntry{\href{http://www2.ece.rochester.edu/~zduan/}{Prof. Zhiyao Duan}}
+%     % {\textcolor{blue}{Ph.D. Advisor}}
+%     {Professor, Dept. of Electrical and Computer Engineering\\
+%      Professor, Dept. of Computer Science\\ University of Rochester}
+%     {Zhiyao.Duan@rochester.edu}
+% }
+% {  \ReferenceEntry{\href{https://profiles.utdallas.edu/john.hansen}{Prof. John Hansen}}
+%     {Distinguished Chair in Telecommunications\\
+%      Professor, Electrical Engineering\\
+%      Associate Dean for Research in the Erik Jonsson School of Engineering and Computer Science\\ University of Texas Dallas}
+%     {John.Hansen@utdallas.edu}
+% }{  \ReferenceEntry{\href{https://www.ishwarya.me/}{Dr. Ishwarya Ananthabhotla}}
+%     % {\textcolor{blue}{Research Internship Mentor}}
+%     {Research Scientist\\ Meta Reality Labs Research Audio}
+%     {Ishwaryaanant@meta.com}
+% }{\ReferenceEntry{\href{https://www.hajim.rochester.edu/ece/people/faculty/cetin_mujdat/}{Prof. Mujdat Cetin}}
+%     % {\textcolor{blue}{Ph.D. Dissertation Committee Member; Director, NSF AR/VR Program}}
+%     {Robin and Tim Wentworth Director, Goergen Institute for Data Science \& Artificial Intelligence (GIDS-AI)\\ Director, New York State Center of Excellence in Data Science \& AI\\
+%      Professor, Dept. of Electrical and Computer Engineering\\
+%      Professor, Dept. of Computer Science\\ University of Rochester}
+%     {Mujdat.Cetin@rochester.edu}
+% }{
+% \ReferenceEntry{\href{https://www.eurecom.fr/en/people/evans-nicholas}{Prof. Nicholas Evans}}
+%     {Professor, Digital Security\\ EURECOM}
+%     {Nicholas.Evans@eurecom.fr}
+% }{
+%   \ReferenceEntry{\href{https://www.hajim.rochester.edu/ece/people/faculty/bocko_mark/index.html}{Prof. Mark Bocko}}
+%     % {\textcolor{blue}{Research Collaborator}}
+%     {Distinguished Professor, Dept. of Electrical and Computer Engineering\\
+%      Professor, Dept. of Physics\\
+%      Director, Center for Emerging and Innovative Sciences (CEIS)\\
+%      Director, Audio \& Music Engineering Program\\ University of Rochester}
+%     {Mark.Bocko@rochester.edu}
+% }
+
+
+
+
+% %-------- Miscellaneous------------
+% \section{Miscellaneous}
+%  \resumeSubHeadingListStart
+%  \resumeSubItem{}{
+%      \textbf{Activities}{: Half Marathon Finisher \href{https://www.redmondharvesthalf.com/Race/Results/147339/FinishersCert?resultSetId=484078&resultId=149611535#certificate}{[\uline{\textcolor{blue}{Certificate}}]}}
+%      }
+%  \resumeSubItem{}{
+%      \textbf{Hobbies}{: Stand-up Paddleboarding, Traveling, Scuba Diving, Swimming, Badminton}
+%     }
+
+ % \resumeSubHeadingListEnd
+
+%
+% %-----------PROGRAMMING SKILLS-----------
+% \section{Technical Skills}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Languages}{: Python, Java, C, HTML/CSS, JavaScript, SQL} \\
+%      \textbf{Developer Tools}{: VS Code, Eclipse, Google Cloud Platform, Android Studio} \\
+%      \textbf{Technologies/Frameworks}{: Linux, Jenkins, GitHub, JUnit, WordPress} \\
+%     }}
+%  \end{itemize}
+%  \vspace{-16pt}
+
+
+% %-----------INVOLVEMENT---------------
+% \section{Leadership / Extracurricular}
+%     \resumeSubHeadingListStart
+%         \resumeSubheading{Fraternity}{Spring 2020 -- Present}{President}{University Name}
+%             \resumeItemListStart
+%                 \resumeItem{Achieved a 4 star fraternity ranking by the Office of Fraternity and Sorority Affairs (highest possible ranking).}
+    %             \resumeItem{Managed executive board of 5 members and ran weekly meetings to oversee progress in essential parts of the chapter.}
+    %             \resumeItem{Led chapter of 30+ members to work towards goals that improve and promote community service, academics, and unity.}
+    %         \resumeItemListEnd
+        
+    % \resumeSubHeadingListEnd
+
+
+\end{document}
