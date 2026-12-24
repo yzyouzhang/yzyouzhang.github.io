@@ -750,26 +750,74 @@
 
 \resumeSubHeadingListStart
 \cvNote{I contributed substantially to the \textbf{proposal development and writing} of the following externally awarded grants, including independently developing my own graduate fellowship proposal. I was typically the primary PhD student researcher on these projects.}
-    \resumeSubheading
-    {Attributable Watermarking and Deepfake Detection for Responsible Audiobox \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Dec 2024 -- Nov 2025}{\href{https://ai.meta.com/research/audiobox-responsible-generation-grant/}{Meta Audiobox Responsible Generation Grant}}{\$50,000}
-    
-    \resumeSubheading
-    {\href{https://nij.ojp.gov/funding/awards/15pnij-23-gg-01933-ress}{Audio Deepfake Detection for Forensics and Security} \normalfont(Awarded Fellow: \href{https://yzyouzhang.com/}{\uline{You Zhang}})}{Jan 2024 -- Jul 2025}{\textbf{National Institute of Justice (NIJ) Graduate Research Fellowship}}{\$64,003}
+% ORIGINAL (grant entries):
+%     \resumeSubheading
+%     {Attributable Watermarking and Deepfake Detection for Responsible Audiobox \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Dec 2024 -- Nov 2025}{\href{https://ai.meta.com/research/audiobox-responsible-generation-grant/}{Meta Audiobox Responsible Generation Grant}}{\$50,000}
+%
+%     \resumeSubheading
+%     {\href{https://nij.ojp.gov/funding/awards/15pnij-23-gg-01933-ress}{Audio Deepfake Detection for Forensics and Security} \normalfont(Awarded Fellow: \href{https://yzyouzhang.com/}{\uline{You Zhang}})}{Jan 2024 -- Jul 2025}{\textbf{National Institute of Justice (NIJ) Graduate Research Fellowship}}{\$64,003}
+%
+%     \resumeSubheading
+%     {Safeguarding Generative AI by Audio-Visual Deepfake Detection \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Jul 2024 -- Jun 2025}{\href{https://nairrpilot.org/opportunities/allocations}{National AI Research Resource (NAIRR) Pilot}}{10,000 GPU hours}
+%
+%     \resumeSubheading
+%     {Toward Noise Resilient Voice Spoofing Countermeasures \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Jan 2024 -- Dec 2024}{New York State Center of Excellence in Data Science}{\$60,000}
+%
+%     \resumeSubheading
+%     {\href{https://www.microsoft.com/en-us/research/project/afmr-multimodal-and-crossmodal-learning/}{Training Audio-Visual Foundation Models to Capture Fine-Grained Dependencies} \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Nov 2023 -- Jun 2024}{\href{https://www.microsoft.com/en-us/research/collaboration/accelerating-foundation-models-research/overview/}{Microsoft Accelerate Foundation Models Research (AFMR) initiative}}{20,000 Azure credits}
+%
+%     \resumeSubheading
+%     {Developing and Deploying Spoofing Aware Speaker Verification Systems \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Jan 2023 -- Dec 2023}{New York State Center of Excellence in Data Science}{\$59,989}
+%
+%     \resumeSubheading
+%     {Personalized Immersive Spatial Audio with Neural Field \normalfont(PIs: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}} and \href{https://www.hajim.rochester.edu/ece/people/faculty/bocko_mark/index.html}{\uline{Mark Bocko}})}{Nov 2022 -- Oct 2023}{\href{https://www.hajim.rochester.edu/dsc/research/funding.html}{University of Rochester Goergen Institute for Data Science seed funding program}}{\$20,000}
+% FIX: (1) spacing: each grant is a 2-line block with only ~4pt between blocks, so the section read
+%          as one dense wall. \grantEntry (defined below) adds 3pt before each entry -- Grants only,
+%          so Education (same \resumeSubheading, short entries) keeps its tighter spacing.
+%      (2) one emphasis style: only the grant TITLE is bold. The NIJ funder line was bold-italic
+%          (others plain italic) -> plain italic like the rest.
+%      (3) your own name had an underlined link to your own homepage ("Awarded Fellow: You Zhang") ->
+%          plain text "Fellow: You Zhang", like your name elsewhere in the CV.
+%      (4) links on the funder (2nd line) only, as in the other entries: the NIJ award link moved from
+%          the title to the funder name; the AFMR title link (project page) dropped, its funder already links.
+%      (5) funder names in Title Case, matching the others; Microsoft's programme is officially
+%          "Accelerating Foundation Models Research" (see its URL), not "Accelerate ...".
+%      Order unchanged: already newest END date first.
+%
+% \grantEntry{title}{role: PI / Fellow}{dates}{funder}{amount}
+\newcommand{\grantEntry}[5]{%
+  \par\vspace{3pt}%
+  \resumeSubheading{#1 \normalfont(#2)}{#3}{#4}{#5}%
+}
+\newcommand{\Duan}{\href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}}} % used in every PI field
 
-    \resumeSubheading
-    {Safeguarding Generative AI by Audio-Visual Deepfake Detection \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Jul 2024 -- Jun 2025}{\href{https://nairrpilot.org/opportunities/allocations}{National AI Research Resource (NAIRR) Pilot}}{10,000 GPU hours}
+  \grantEntry{Attributable Watermarking and Deepfake Detection for Responsible Audiobox}
+    {PI: \Duan}{Dec 2024 -- Nov 2025}
+    {\href{https://ai.meta.com/research/audiobox-responsible-generation-grant/}{Meta Audiobox Responsible Generation Grant}}{\$50,000}
 
-    \resumeSubheading
-    {Toward Noise Resilient Voice Spoofing Countermeasures \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Jan 2024 -- Dec 2024}{New York State Center of Excellence in Data Science}{\$60,000}
-    
-    \resumeSubheading
-    {\href{https://www.microsoft.com/en-us/research/project/afmr-multimodal-and-crossmodal-learning/}{Training Audio-Visual Foundation Models to Capture Fine-Grained Dependencies} \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Nov 2023 -- Jun 2024}{\href{https://www.microsoft.com/en-us/research/collaboration/accelerating-foundation-models-research/overview/}{Microsoft Accelerate Foundation Models Research (AFMR) initiative}}{20,000 Azure credits}
-    
-    \resumeSubheading
-    {Developing and Deploying Spoofing Aware Speaker Verification Systems \normalfont(PI: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}})}{Jan 2023 -- Dec 2023}{New York State Center of Excellence in Data Science}{\$59,989}
-    
-    \resumeSubheading
-    {Personalized Immersive Spatial Audio with Neural Field \normalfont(PIs: \href{http://www2.ece.rochester.edu/~zduan/}{\uline{Zhiyao Duan}} and \href{https://www.hajim.rochester.edu/ece/people/faculty/bocko_mark/index.html}{\uline{Mark Bocko}})}{Nov 2022 -- Oct 2023}{\href{https://www.hajim.rochester.edu/dsc/research/funding.html}{University of Rochester Goergen Institute for Data Science seed funding program}}{\$20,000}
+  \grantEntry{Audio Deepfake Detection for Forensics and Security}
+    {Fellow: You Zhang}{Jan 2024 -- Jul 2025}
+    {\href{https://nij.ojp.gov/funding/awards/15pnij-23-gg-01933-ress}{National Institute of Justice (NIJ) Graduate Research Fellowship}}{\$64,003}
+
+  \grantEntry{Safeguarding Generative AI by Audio-Visual Deepfake Detection}
+    {PI: \Duan}{Jul 2024 -- Jun 2025}
+    {\href{https://nairrpilot.org/opportunities/allocations}{National AI Research Resource (NAIRR) Pilot}}{10,000 GPU hours}
+
+  \grantEntry{Toward Noise Resilient Voice Spoofing Countermeasures}
+    {PI: \Duan}{Jan 2024 -- Dec 2024}
+    {New York State Center of Excellence in Data Science}{\$60,000}
+
+  \grantEntry{Training Audio-Visual Foundation Models to Capture Fine-Grained Dependencies}
+    {PI: \Duan}{Nov 2023 -- Jun 2024}
+    {\href{https://www.microsoft.com/en-us/research/collaboration/accelerating-foundation-models-research/overview/}{Microsoft Accelerating Foundation Models Research (AFMR)}}{20,000 Azure credits}
+
+  \grantEntry{Developing and Deploying Spoofing Aware Speaker Verification Systems}
+    {PI: \Duan}{Jan 2023 -- Dec 2023}
+    {New York State Center of Excellence in Data Science}{\$59,989}
+
+  \grantEntry{Personalized Immersive Spatial Audio with Neural Field}
+    {PIs: \Duan\ and \href{https://www.hajim.rochester.edu/ece/people/faculty/bocko_mark/index.html}{\uline{Mark Bocko}}}{Nov 2022 -- Oct 2023}
+    {\href{https://www.hajim.rochester.edu/dsc/research/funding.html}{University of Rochester Goergen Institute for Data Science Seed Funding Program}}{\$20,000}
 \resumeSubHeadingListEnd
 
  % https://www.library.rochester.edu/about/news/seed-funding-reflects-how-data-science-arvr-transform-research-rochester
